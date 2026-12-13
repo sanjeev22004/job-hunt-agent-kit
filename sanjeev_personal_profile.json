@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-13",
+  "purpose": "Consolidated source-of-truth personal and professional profile of Sanjeev Prasad for AI assistants",
+  "identity": {
+    "full_name": "Sanjeev Prasad",
+    "current_title": "Software Development Engineer",
+    "current_company": "Daffodil Software",
+    "location": "Gurugram, India",
+    "country": "India",
+    "timezone": "IST (Asia/Kolkata)",
+    "phone": "7546022671",
+    "email": "sanjeevprasad2004@gmail.com",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/sanjeev2004/",
+      "leetcode": "https://leetcode.com/u/sanjeevprasad2004/",
+      "linktree": "https://linktr.ee/sanjeevprasad2004"
+    }
+  },
+  "summary": {
+    "professional_summary": "Software Developer with experience in designing scalable microservices and high-performance REST APIs using .NET and Entity Framework Core. Proficient in distributed systems, gRPC, Redis, PostgreSQL, and AWS cloud services (SQS, S3, Cognito, AppConfig, CloudWatch). Experienced in securing APIs with JWT and OAuth 2.0, observability with OpenTelemetry/Jaeger/Prometheus, and backed by a strong foundation in Data Structures & Algorithms (DSA), system design, OOP, and databases.",
+    "headline": "Mid-Level Backend Engineer specializing in scalable .NET microservices, gRPC, and AWS cloud architectures",
+    "exit_story": "Engineered 10+ high-performance microservices, optimized REST API response times by 50% with Redis, and achieved 90% test coverage. Ready to bring production-tested backend expertise to a high-impact Mid-Level SDE / Backend Engineer role.",
+    "superpowers": [
+      "Scalable .NET / C# Microservices & gRPC",
+      "High-Performance REST APIs & Caching (Redis, sub-800ms SLA)",
+      "Cloud Architectures & Observability (AWS SQS, S3, Cognito, AppConfig, CloudWatch, Jaeger/OpenTelemetry, Prometheus)",
+      "Strong Data Structures, Algorithms & Problem Solving"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Unthinkable Solutions LLP",
+      "title": "Software Development Engineer",
+      "location": "Gurugram, India",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "is_current": true,
+      "organization_size_context": "50+ person engineering organization",
+      "highlights": [
+        {
+          "category": "Microservices Architecture & Communication",
+          "detail": "Designed 10+ scalable microservices using gRPC and RESTful APIs, improving inter-service data flow."
+        },
+        {
+          "category": "API Design",
+          "detail": "Engineered versioned RESTful APIs with ASP.NET Core, incorporating Dependency Injection, input validation middleware, and standardized error handling to improve system reliability and maintainability."
+        },
+        {
+          "category": "Code Quality",
+          "detail": "Ensured high code quality using SonarQube and rigorous peer code reviews; developed unit tests covering 90% of code, reducing bugs and improving maintainability and developer efficiency."
+        },
+        {
+          "category": "System Performance Optimization",
+          "detail": "Achieved an 800ms SLA target through database indexing, query optimization, and background processing."
+        },
+        {
+          "category": "Custom Internal Packages",
+          "detail": "Built shared internal packages (NuGet/NPM utilities) for centralized error handling, authorization, and shared utilities, reducing duplicated code across services."
+        },
+        {
+          "category": "Authentication & Authorization",
+          "detail": "Secured APIs using JWT, OAuth 2.0, and API Keys, implementing policy-based authorization to enforce enterprise security compliance across microservices."
+        },
+        {
+          "category": "Caching",
+          "detail": "Integrated Redis distributed caching across key microservices, reducing database load and improving endpoint response times by 50%."
+        },
+        {
+          "category": "AWS Services",
+          "detail": "Leveraged the AWS ecosystem including SQS for asynchronous event-driven messaging, S3 for object storage, Cognito for identity management, AppConfig for dynamic feature configuration, and CloudWatch for centralized operational monitoring."
+        },
+        {
+          "category": "Production Support",
+          "detail": "Diagnosed and resolved production incidents across distributed microservices within a 50+ person engineering organization, collaborating cross-functionally to identify root causes and minimize service disruption."
+        },
+        {
+          "category": "Monitoring & Observability",
+          "detail": "Implemented comprehensive observability using AWS CloudWatch for centralized logging, Jaeger with OpenTelemetry for distributed tracing, and Prometheus for metrics tracking, improving issue detection and performance visibility across microservices by 60%.",
+          "source_note": "Added in 2026 Resume"
+        }
+      ],
+      "key_metrics": {
+        "microservices_designed": "10+",
+        "api_latency_reduction_percent": 50,
+        "sla_target_ms": 800,
+        "unit_test_coverage_percent": 90,
+        "observability_improvement_percent": 60,
+        "engineering_org_size": "50+"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "name": "Swift Mart",
+      "domain": "E-commerce",
+      "repo_urls": [
+        "https://github.com/sanjeev22004/swiftMart",
+        "https://github.com/sanjeev2004/swiftMart"
+      ],
+      "highlights": [
+        "Developed a modular e-commerce system using the .NET Core ecosystem and PostgreSQL, implementing JWT-based security for granular role-based access control (RBAC).",
+        "Engineered a semantic search architecture utilizing vector embeddings, enabling low-latency product discovery and similarity search."
+      ],
+      "technologies": [
+        ".NET",
+        ".NET Core",
+        "PostgreSQL",
+        "MongoDB",
+        "JWT",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap"
+      ]
+    }
+  ],
+  "skills": {
+    "languages": [
+      "C#",
+      "C++",
+      "C",
+      "JavaScript",
+      "SQL"
+    ],
+    "frameworks_and_technologies": [
+      ".NET",
+      ".NET Core",
+      "ASP.NET Core",
+      "Entity Framework Core",
+      "gRPC",
+      "RESTful APIs",
+      "Node.js",
+      "Express",
+      "Redis",
+      "JWT",
+      "OAuth 2.0",
+      "HTML",
+      "CSS",
+      "Bootstrap"
+    ],
+    "databases": [
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "MS SQL Server",
+      "AWS DocumentDB"
+    ],
+    "cloud_and_observability": [
+      "AWS SQS",
+      "AWS S3",
+      "AWS Cognito",
+      "AWS AppConfig",
+      "AWS CloudWatch",
+      "AWS DocumentDB",
+      "Jaeger",
+      "OpenTelemetry",
+      "Prometheus",
+      "Grafana"
+    ],
+    "tools_and_software": [
+      "SonarQube",
+      "Git",
+      "GitHub",
+      "Visual Studio Code"
+    ],
+    "coursework": [
+      "Data Structures and Algorithms (DSA)",
+      "Database Management Systems (DBMS)",
+      "Object-Oriented Programming (OOPS)",
+      "Computer Networks (CN)",
+      "Operating Systems (OS)"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Dr Akhilesh Das Gupta Institute of Professional Studies (ADGIPS), Delhi",
+      "degree": "Bachelor of Technology (B.Tech) in Information Technology",
+      "percentage": 91.9
+    },
+    {
+      "institution": "Army Public School, Ranchi",
+      "board": "CBSE",
+      "qualifications": [
+        {
+          "level": "Class XII (PCM)",
+          "percentage": 94.4
+        },
+        {
+          "level": "Class X",
+          "percentage": 92.5
+        }
+      ]
+    }
+  ],
+  "achievements": {
+    "competitive_programming": {
+      "leetcode_profile": "https://leetcode.com/u/sanjeevprasad2004/",
+      "leetcode_contests_participated": "70+",
+      "dsa_problems_solved": "500+",
+      "platforms": [
+        "LeetCode",
+        "CodeChef",
+        "GeeksforGeeks"
+      ],
+      "awards": [
+        "1st position at BYTE BATTLE organized by CodeChef ADGIPS (2023)"
+      ]
+    },
+    "hackathons": [
+      "Flipkart Grid 5.0",
+      "Flipkart Grid 6.0",
+      "HackOn Amazon Season 4",
+      "EY Techathon 4.0",
+      "Woodpecker Hackathon"
+    ]
+  },
+  "job_search_preferences": {
+    "target_experience_years": "1-5 years (positioning as 2+ YOE)",
+    "role_priority": {
+      "highest_priority": [
+        ".NET Developer",
+        "Backend Engineer (.NET / C#)",
+        ".NET Full Stack Developer"
+      ],
+      "high_priority": [
+        "Software Development Engineer (SDE / Mid-Level)",
+        "Backend Engineer",
+        "Software Engineer"
+      ]
+    },
+    "archetypes": [
+      {
+        "name": "Mid-Level Backend Engineer (.NET / C#)",
+        "level": "Mid (2+ yrs experience)",
+        "fit": "primary"
+      },
+      {
+        "name": "Full Stack Engineer",
+        "level": "Mid (2+ yrs experience)",
+        "fit": "secondary"
+      },
+      {
+        "name": "Distributed Systems / AI",
+        "level": "Mid",
+        "fit": "adjacent"
+      }
+    ],
+    "excluded_roles_and_tiers": [
+      "Internships",
+      "Graduate/Fresher programs",
+      "Manager",
+      "Director",
+      "VP",
+      "QA-only",
+      "Tester"
+    ],
+    "excluded_tech_keywords": [
+      "iOS",
+      "Android",
+      "PHP",
+      "Ruby",
+      "Embedded",
+      "Firmware",
+      "FPGA",
+      "ASIC",
+      "Blockchain",
+      "Web3",
+      "Crypto",
+      "Salesforce Admin",
+      "SAP",
+      "Oracle EBS",
+      "Mainframe",
+      "COBOL"
+    ],
+    "location_and_work_mode": {
+      "work_modes": [
+        "Remote",
+        "Hybrid",
+        "On-site"
+      ],
+      "country": "India",
+      "timezone": "IST (Asia/Kolkata)",
+      "flexibility": "Remote (India) OR Hybrid / On-site anywhere in India"
+    },
+    "visa_and_authorization": {
+      "authorized_in": [
+        "India"
+      ],
+      "needs_sponsorship": false,
+      "visa_status": "Legally authorized to work in India only. Does NOT hold or require foreign work visas/sponsorship for other countries (only remote-compatible global roles or India-based roles)."
+    },
+    "compensation": {
+      "currency": "INR",
+      "target_range": "₹9L–₹25L INR per annum",
+      "minimum": "₹9L+ INR per annum"
+    },
+    "notice_period": {
+      "status": "immediate joiner"
+    },
+    "preferred_job_sources": [
+      "LinkedIn",
+      "Naukri",
+      "Company career pages"
+    ],
+    "job_freshness_policy": {
+      "preferred_max_age_days": 3,
+      "hard_max_age_days": 15
+    },
+    "primary_domain": "Software Engineering",
+    "output_language": "en"
+  },
+  "ai_assistant_guidelines": {
+    "resume_handling": "Use Sanjeev's resume/profile (in PDF form) from context automatically without asking him to re-upload.",
+    "outreach_and_emails": {
+      "referral_message_word_count": "80-150 words",
+      "referral_templates": "Alternate between direct value proposition and tech/culture engagement templates.",
+      "contact_targets_per_company": {
+        "recruiting_team": 5,
+        "engineering_team": 5,
+        "junior_engineers": 5
+      },
+      "privacy_and_accuracy": "Never fabricate email addresses or contact information; only use publicly available contacts."
+    }
+  }
+}
