@@ -1,0 +1,317 @@
+{
+  "runs": [
+    {
+      "run_date": "2026-12-13",
+      "new_jobs": 7,
+      "new_outreach": 4,
+      "notes": "Test run across LinkedIn/Careersat, Naukri, Indeed, and YC Work at a Startup. Synced to Google Sheets, Gmail draft verified, Excel exported."
+    },
+    {
+      "run_date": "2026-12-13",
+      "new_jobs": 4,
+      "new_outreach": 2,
+      "notes": "Interactive /job-hunt run: added 4 fresh LinkedIn/Levels.fyi roles (CodeVyasa, ANSR/American Airlines, Aon, Thinkbridge). HiringCafe hit Cloudflare bot check."
+    },
+    {
+      "run_date": "2026-12-13",
+      "new_jobs": 5,
+      "new_outreach": 2,
+      "notes": "HiringCafe interactive run: 5 fresh .NET roles (2-6 days old, 1-4 YOE) before Cloudflare 403 block."
+    }
+  ],
+  "jobs": [
+    {
+      "date": "2026-12-13",
+      "company": "Gartner",
+      "title": "Software Engineer (.NET / Full Stack)",
+      "portal": "LinkedIn / Careersat",
+      "url": "https://careersat.tech/jobs/gartner-software-engineer-2-4-yrs-in-csharp-dotnet-full-stack",
+      "location": "India (Hybrid)",
+      "posted": "Active (Dec 2026)",
+      "match_score": "95%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "2-4 yrs C#/.NET full stack; strong fit for Sanjeev's 2+ YOE .NET profile"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Zelis",
+      "title": "Software Engineer - .NET Developer",
+      "portal": "Indeed",
+      "url": "https://in.indeed.com/q-dotnet-developer-2-years-experience-l-hyderabad,-telangana-jobs.html",
+      "location": "Hyderabad (Hybrid Remote)",
+      "posted": "Active (Dec 2026)",
+      "match_score": "92%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "2-4 yrs C# and .NET"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Lumel",
+      "title": "Backend Developer - C#/.NET / Node.js",
+      "portal": "Indeed",
+      "url": "https://in.indeed.com/q-net-developer-2-years-experience-jobs.html",
+      "location": "Chennai (Remote / Hybrid)",
+      "posted": "Active (Dec 2026)",
+      "match_score": "92%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "2-4 yrs C#/.NET + Node.js matches Sanjeev's exact stack"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Medi Assist",
+      "title": "Dot Net Developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/dot-net-developer-with-2-plus-years-experience-jobs-in-bangalore",
+      "location": "Bengaluru",
+      "posted": "Active (Dec 2026)",
+      "match_score": "90%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "2-5 yrs .NET Core, ASP.NET Core, Web API"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "PB Partners",
+      "title": "Jr. Software Engineer (.NET)",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/dot-net-developer-with-2-plus-years-experience-jobs-46",
+      "location": "Gurugram",
+      "posted": "Active (Dec 2026)",
+      "match_score": "90%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "1-3 yrs .NET in Gurugram (Sanjeev's current city)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Openbenchmarks (YC F24)",
+      "title": "Founding Engineer (AI + Backend)",
+      "portal": "Y Combinator (Work at a Startup)",
+      "url": "https://www.workatastartup.com/jobs/122213",
+      "location": "Remote (India)",
+      "posted": "Active (Dec 2026)",
+      "match_score": "82%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "High-performance backend & AI infrastructure; remote India"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Strac (YC W22)",
+      "title": "Software Engineer",
+      "portal": "Y Combinator (Work at a Startup)",
+      "url": "https://www.workatastartup.com/jobs/87272",
+      "location": "India (Bengaluru / Pune / Mumbai)",
+      "posted": "Active (Dec 2026)",
+      "match_score": "82%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "Backend/fullstack cloud & AWS architecture"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "CodeVyasa",
+      "title": "Dotnet Developer",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/dotnet-developer-at-codevyasa-4498729752",
+      "location": "Gurugram, Haryana (On-site)",
+      "posted": "2026-12-10",
+      "match_score": "88%",
+      "status": "Applied (LinkedIn Easy Apply)",
+      "notes": "C#, .NET, ASP.NET, REST API, SQL, EF (stretch 4+ yrs listed; Gurugram)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "ANSR Global (American Airlines Tech Hub)",
+      "title": "Engineer, IT Software - FullStack [T500-31480]",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/engineer-it-software-fullstack-t500-31480-at-ansr-4501334049",
+      "location": "Hyderabad (On-site)",
+      "posted": "2026-12-11",
+      "match_score": "85%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "C#, PostgreSQL, Redis, AWS, REST, Docker/K8s (stretch 4+ yrs listed)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Aon",
+      "title": "Software Engineer",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-at-aon-4501515012",
+      "location": "Bengaluru",
+      "posted": "2026-12-11",
+      "match_score": "84%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "C++, Java, Python, JS, AWS/Cloud, CI/CD, Docker (~$11.6k USD est.)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Thinkbridge Software",
+      "title": "Senior Dotnet Developer",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/senior-dotnet-developer-at-thinkbridge-4499878068",
+      "location": "Remote (Pune base)",
+      "posted": "2026-12-08",
+      "match_score": "82%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "C#, .NET, SQL, REST, Unit Testing (stretch 4-6 yrs; remote)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Colt Group",
+      "title": "Engineer, Application Development (.Net)",
+      "portal": "HiringCafe",
+      "url": "https://hiringcafe.com/job/engineer-application-development-net-colt-group-gurugram-haryana-05tg71ctjpyuoody",
+      "location": "Gurugram or Bangalore (On-site)",
+      "posted": "2026-12-10 (3d ago)",
+      "match_score": "96%",
+      "status": "Opened SuccessFactors - Needs Sign In",
+      "notes": "2-3 yrs ASP.NET, C#.NET, Web API, .NET Core; Direct portal: https://joblistings.colt.net/job/Gurugram-Engineer%2C-Application-Development-%28_Net%29/1464905233/"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "HubBroker",
+      "title": ".NET Developer Developer",
+      "portal": "HiringCafe",
+      "url": "https://hiringcafe.com/job/net-developer-developer-hubbroker-ahmedabad-gujarat-9mifli01q96zhq65",
+      "location": "Ahmedabad, Gujarat (On-site)",
+      "posted": "2026-12-11 (2d ago)",
+      "match_score": "93%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "1-3 yrs .NET experience"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Harman International",
+      "title": "Associate Engineer - Dot Net Developer",
+      "portal": "HiringCafe",
+      "url": "https://hiringcafe.com/job/associate-engineer-dot-net-developer-harman-international-bangalore-8d6nfc95r4rsgg47",
+      "location": "Bangalore, Karnataka (On-site)",
+      "posted": "2026-12-07 (6d ago)",
+      "match_score": "92%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "2-4 yrs C#, .NET Core, ASP.NET Core Web API, SQL"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "HOERBIGER",
+      "title": ".NET developer ( Junior Associate Software)",
+      "portal": "HiringCafe",
+      "url": "https://hiringcafe.com/job/net-developer-junior-associate-software-hoerbiger-pune-maharashtra-gbv0lg9r46lecmck",
+      "location": "Pune, Maharashtra (Hybrid)",
+      "posted": "2026-12-08 (5d ago)",
+      "match_score": "91%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "1-2 yrs .NET, C#, Web API, SQL"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "NEC Software Solutions India",
+      "title": "Software Engineer / Senior Software Engineer - .Net, C#, MVC, JQuery",
+      "portal": "HiringCafe",
+      "url": "https://hiringcafe.com/classic?searchState=%7B%22searchQuery%22%3A%22.NET%22%7D",
+      "location": "Mumbai, Maharashtra (Hybrid)",
+      "posted": "2026-12-09 (4d ago)",
+      "match_score": "89%",
+      "status": "Discovered - Ready to Apply",
+      "notes": "2-4 yrs .NET Framework, C#, MVC, SQL"
+    }
+  ],
+  "outreach": [
+    {
+      "date": "2026-12-13",
+      "company": "Gartner",
+      "contact_name": "Gartner India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / Software Engineering",
+      "channel": "LinkedIn + Gmail Draft",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=Gartner%20Talent%20Acquisition%20OR%20Software%20Engineer%20India",
+      "subject": "Referral Request: Software Engineer (.NET / Full Stack) - Gartner",
+      "message_body": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the Software Engineer (.NET / Full Stack) opening at Gartner and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: https://careersat.tech/jobs/gartner-software-engineer-2-4-yrs-in-csharp-dotnet-full-stack\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+      "status": "Gmail Draft Created (Insert Recipient) / LinkedIn Ready"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Zelis",
+      "contact_name": "Zelis India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / .NET Engineering",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=Zelis%20Talent%20Acquisition%20OR%20Software%20Engineer%20India",
+      "subject": "Referral Request: Software Engineer - .NET Developer - Zelis",
+      "message_body": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the Software Engineer - .NET Developer opening at Zelis and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: https://in.indeed.com/q-dotnet-developer-2-years-experience-l-hyderabad,-telangana-jobs.html\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+      "status": "Drafted - Ready for LinkedIn"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Lumel",
+      "contact_name": "Lumel India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / Backend Engineering",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=Lumel%20Talent%20Acquisition%20OR%20Software%20Engineer%20India",
+      "subject": "Referral Request: Backend Developer (C#/.NET) - Lumel",
+      "message_body": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the Backend Developer - C#/.NET / Node.js opening at Lumel and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: https://in.indeed.com/q-net-developer-2-years-experience-jobs.html\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+      "status": "Drafted - Ready for LinkedIn"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Openbenchmarks (YC F24)",
+      "contact_name": "Fenil Suchak",
+      "role_team": "Founder",
+      "channel": "YC Work at a Startup",
+      "contact_url": "https://www.workatastartup.com/companies/openbenchmarks",
+      "subject": "Application & Interest: Founding Engineer (AI + Backend) - Openbenchmarks",
+      "message_body": "Hi Fenil,\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the Founding Engineer (AI + Backend) opening at Openbenchmarks and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: https://www.workatastartup.com/jobs/122213\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+      "status": "Drafted - Ready on YC"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "CodeVyasa",
+      "contact_name": "CodeVyasa India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / .NET Engineering",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=CodeVyasa%20Talent%20Acquisition%20OR%20Dotnet%20India",
+      "subject": "Referral Request: Dotnet Developer - CodeVyasa",
+      "message_body": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the Dotnet Developer opening at CodeVyasa and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: https://www.linkedin.com/jobs/view/dotnet-developer-at-codevyasa-4498729752\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+      "status": "Drafted - Ready for LinkedIn"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Aon",
+      "contact_name": "Aon Bengaluru Recruiter / Engineer",
+      "role_team": "Talent Acquisition / Software Engineering",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=Aon%20Talent%20Acquisition%20OR%20Software%20Engineer%20India",
+      "subject": "Referral Request: Software Engineer - Aon",
+      "message_body": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the Software Engineer opening at Aon and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: https://www.linkedin.com/jobs/view/software-engineer-at-aon-4501515012\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+      "status": "Drafted - Ready for LinkedIn"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Colt Group",
+      "contact_name": "Colt Technology Services India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / Application Development",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=Colt%20Technology%20Services%20Talent%20Acquisition%20OR%20Dotnet%20Gurugram",
+      "subject": "Referral Request: Engineer, Application Development (.Net) - Colt Group",
+      "message_body": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the Engineer, Application Development (.Net) opening at Colt Group and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: https://hiringcafe.com/job/engineer-application-development-net-colt-group-gurugram-haryana-05tg71ctjpyuoody\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+      "status": "Drafted - Ready for LinkedIn"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Harman International",
+      "contact_name": "Harman India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / .NET Engineering",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=HARMAN%20India%20Talent%20Acquisition%20OR%20Software%20Engineer",
+      "subject": "Referral Request: Associate Engineer - Dot Net Developer - Harman International",
+      "message_body": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the Associate Engineer - Dot Net Developer opening at Harman International and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: https://hiringcafe.com/job/associate-engineer-dot-net-developer-harman-international-bangalore-8d6nfc95r4rsgg47\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+      "status": "Drafted - Ready for LinkedIn"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Colt Group",
+      "contact_name": "Jayanti Verma",
+      "role_team": "Talent Acquisition Optimization Lead",
+      "channel": "LinkedIn InMail (with Resume PDF)",
+      "contact_url": "https://www.linkedin.com/in/jayanti-verma-1a0a9335/",
+      "subject": "Referral Request: Engineer, Application Development (.Net) - Colt Group",
+      "message_body": "Hi Jayanti, I'm Sanjeev, a Software Development Engineer at Daffodil Solutions with around 2 years of experience. I came across the Engineer, Application Development (.Net) opening at Colt Group and feel my profile is a good fit. Would you be open to referring me? Here's the job link: https://hiringcafe.com/job/engineer-application-development-net-colt-group-gurugram-haryana-05tg71ctjpyuoody I'm happy to share my resume or any other details you need. Thanks a lot! Sanjeev Prasad sanjeevprasad2004@gmail.com | 7546022671 LinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+      "status": "Sent (Resume Attached)"
+    }
+  ]
+}
