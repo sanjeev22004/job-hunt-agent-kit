@@ -1,11 +1,65 @@
 #!/usr/bin/env python3
-"""Zero-dependency Excel (.xlsx) exporter for Sanjeev's Job Hunt reports and master tracker."""
+"""Zero-dependency dated JSON & Excel (.xlsx) tracker exporter for Sanjeev's Job Hunt."""
 
 import argparse
+import datetime
 import json
 import os
+import re
 import zipfile
 from xml.sax.saxutils import escape
+
+REFERRAL_TEMPLATE = (
+    "Hi [Name],\n\n"
+    "I'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. "
+    "I came across the [Job Title] opening at [Company] and feel my profile is a good fit. "
+    "Would you be open to referring me?\n\n"
+    "Here's the job link: [link]\n\n"
+    "I'm happy to share my resume or any other details you need. Thanks a lot!\n\n"
+    "Sanjeev Prasad\n"
+    "sanjeevprasad2004@gmail.com | 7546022671\n"
+    "LinkedIn: https://www.linkedin.com/in/sanjeev2004/"
+)
+
+DEFAULT_MESSAGE_TEMPLATES = {
+    "gmail_draft": REFERRAL_TEMPLATE,
+    "linkedin": REFERRAL_TEMPLATE,
+}
+
+DATED_JSON_RE = re.compile(r"^job_hunt_(\d{4}-\d{2}-\d{2})\.json$")
+
+JOB_HEADERS = [
+    "Date",
+    "Company",
+    "Job Title",
+    "Portal",
+    "Job URL",
+    "Location / Mode",
+    "Posted",
+    "Notes",
+]
+JOB_KEYS = ["date", "company", "title", "portal", "url", "location", "posted", "notes"]
+
+OUTREACH_HEADERS = [
+    "Date",
+    "Company",
+    "Contact Name",
+    "Role / Team",
+    "Channel",
+    "Contact / Profile URL",
+    "Subject",
+    "Template Used",
+]
+OUTREACH_KEYS = [
+    "date",
+    "company",
+    "contact_name",
+    "role_team",
+    "channel",
+    "contact_url",
+    "subject",
+    "template_used",
+]
 
 
 def col_letter(idx: int) -> str:
@@ -22,7 +76,7 @@ def build_sheet_xml(rows: list[list[str]], has_header: bool = True) -> str:
     lines = [
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',
         '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">',
-        "<sheetViews><sheetView workbookViewId=\"0\"/></sheetViews>",
+        '<sheetViews><sheetView workbookViewId="0"/></sheetViews>',
         "<sheetData>",
     ]
     for r_idx, row in enumerate(rows, start=1):
@@ -31,7 +85,6 @@ def build_sheet_xml(rows: list[list[str]], has_header: bool = True) -> str:
         for c_idx, val in enumerate(row, start=1):
             ref = f"{col_letter(c_idx)}{r_idx}"
             text = "" if val is None else str(val)
-            # Strip ASCII control chars disallowed in XML 1.0
             clean = "".join(ch for ch in text if ch in ("\t", "\n", "\r") or ord(ch) >= 32)
             lines.append(
                 f'<c r="{ref}" t="inlineStr"{style_attr}><is><t xml:space="preserve">{escape(clean)}</t></is></c>'
@@ -57,7 +110,9 @@ def write_xlsx(output_path: str, sheets: list[tuple[str, list[list[str]]]]) -> N
     wb_rels = [
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',
         '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">',
-        '<Relationship Id="rIdStyles" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>',
+        '<Relationship Id="rIdStyles" Type="application/vnd.openxmlformats-officedocument.spreadsheetml.styles" Target="styles.xml"/>'.replace(
+            "/styles", "/relationships/styles"
+        ),
     ]
 
     for idx, (name, _) in enumerate(sheets, start=1):
@@ -127,106 +182,210 @@ def normalize_rows(headers: list[str], items: list[dict], keys: list[str]) -> li
     return rows
 
 
+def sanitize_job(job: dict, default_date: str) -> dict:
+    """Keep job fields without post-application status tracing."""
+    return {
+        "date": job.get("date") or default_date,
+        "company": job.get("company", ""),
+        "title": job.get("title", ""),
+        "portal": job.get("portal", ""),
+        "url": job.get("url", ""),
+        "location": job.get("location", ""),
+        "posted": job.get("posted", ""),
+        "notes": job.get("notes", ""),
+    }
+
+
+def sanitize_outreach(item: dict, default_date: str) -> dict:
+    """Strip message_body and status; keep only metadata and template_used."""
+    channel = item.get("channel", "")
+    template_used = item.get("template_used")
+    if not template_used:
+        template_used = "gmail_draft" if ("gmail" in channel.lower() or "mail" in channel.lower()) else "linkedin"
+    return {
+        "date": item.get("date") or default_date,
+        "company": item.get("company", ""),
+        "contact_name": item.get("contact_name", ""),
+        "role_team": item.get("role_team", ""),
+        "channel": channel,
+        "contact_url": item.get("contact_url", ""),
+        "subject": item.get("subject", ""),
+        "template_used": template_used,
+    }
+
+
+def normalize_templates(raw: dict | None) -> dict[str, str]:
+    """Ensure only the 2 referral templates (gmail_draft, linkedin) are stored."""
+    if not isinstance(raw, dict):
+        return dict(DEFAULT_MESSAGE_TEMPLATES)
+    return {
+        "gmail_draft": str(raw.get("gmail_draft") or DEFAULT_MESSAGE_TEMPLATES["gmail_draft"]),
+        "linkedin": str(raw.get("linkedin") or DEFAULT_MESSAGE_TEMPLATES["linkedin"]),
+    }
+
+
+def find_previous_day_json(trackers_dir: str, run_date: str) -> str | None:
+    """Find ONLY the previous day's JSON (or the single most recent prior dated JSON)."""
+    if not os.path.isdir(trackers_dir):
+        return None
+    target_dt = datetime.date.fromisoformat(run_date)
+    yesterday = (target_dt - datetime.timedelta(days=1)).isoformat()
+    yesterday_path = os.path.join(trackers_dir, f"job_hunt_{yesterday}.json")
+    if os.path.exists(yesterday_path):
+        return yesterday_path
+
+    candidates: list[tuple[str, str]] = []
+    for fname in os.listdir(trackers_dir):
+        m = DATED_JSON_RE.match(fname)
+        if m and m.group(1) < run_date:
+            candidates.append((m.group(1), os.path.join(trackers_dir, fname)))
+    if not candidates:
+        return None
+    candidates.sort(key=lambda pair: pair[0], reverse=True)
+    return candidates[0][1]
+
+
+def load_dedup_sets(trackers_dir: str, run_date: str) -> tuple[str | None, str | None, set[str], set[tuple[str, str, str, str]], dict | None]:
+    """Load ONLY the previous day's JSON and today's JSON (if present) for deduplication."""
+    prev_path = find_previous_day_json(trackers_dir, run_date)
+    today_path = os.path.join(trackers_dir, f"job_hunt_{run_date}.json")
+    today_exists = today_path if os.path.exists(today_path) else None
+
+    seen_urls: set[str] = set()
+    seen_contacts: set[tuple[str, str, str, str]] = set()
+    today_data: dict | None = None
+
+    for path, is_today in ((prev_path, False), (today_exists, True)):
+        if not path:
+            continue
+        with open(path, "r", encoding="utf-8") as f:
+            doc = json.load(f)
+        if is_today:
+            today_data = doc
+        for j in doc.get("jobs", []):
+            if j.get("url"):
+                seen_urls.add(j["url"])
+        for o in doc.get("outreach", []):
+            seen_contacts.add((
+                o.get("company", ""),
+                o.get("contact_name", ""),
+                o.get("channel", ""),
+                o.get("contact_url", ""),
+            ))
+
+    return prev_path, today_exists, seen_urls, seen_contacts, today_data
+
+
+def build_workbook_sheets(run_date: str, jobs: list[dict], outreach: list[dict], templates: dict[str, str], notes: str) -> list[tuple[str, list[list[str]]]]:
+    """Build Excel sheets with the date in every sheet title (Jobs as main sheet)."""
+    template_rows = [
+        ["Template Key", "Channel", "Referral Template"],
+        ["gmail_draft", "Gmail Draft", templates["gmail_draft"]],
+        ["linkedin", "LinkedIn", templates["linkedin"]],
+    ]
+    summary_rows = [
+        ["Metric", "Value"],
+        ["Run Date", run_date],
+        ["Jobs Applied", str(len(jobs))],
+        ["Referral Outreach Count", str(len(outreach))],
+        ["Stored Message Templates", "2 (gmail_draft, linkedin)"],
+        ["Notes", notes],
+    ]
+    return [
+        (f"Jobs {run_date}", normalize_rows(JOB_HEADERS, jobs, JOB_KEYS)),
+        (f"Outreach {run_date}", normalize_rows(OUTREACH_HEADERS, outreach, OUTREACH_KEYS)),
+        (f"Templates {run_date}", template_rows),
+        (f"Summary {run_date}", summary_rows),
+    ]
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Export Job Hunt JSON data to Excel (.xlsx).")
-    parser.add_argument("--input", help="Optional path to run JSON input file to merge into master.")
-    parser.add_argument("--daily-xlsx", help="Optional output path for dated Excel report.")
-    parser.add_argument("--master-json", help="Cumulative master JSON path to merge/deduplicate.")
-    parser.add_argument("--master-xlsx", help="Cumulative master Excel output path.")
+    parser = argparse.ArgumentParser(description="Export dated Job Hunt JSON and Excel (.xlsx) tracker.")
+    parser.add_argument("--input", help="Path to run JSON payload to merge into today's dated tracker.")
+    parser.add_argument("--date", help="Run date YYYY-MM-DD (defaults to input run_date or today).")
+    parser.add_argument("--trackers-dir", default="trackers", help="Directory for dated JSON and Excel files.")
+    parser.add_argument("--out-json", help="Optional explicit output JSON path.")
+    parser.add_argument("--out-xlsx", help="Optional explicit output Excel path.")
+    parser.add_argument("--prev-context", action="store_true", help="Print seen URLs/contacts from ONLY the previous day's JSON (and today's if present).")
     args = parser.parse_args()
 
-    if not args.input and not (args.master_json and args.master_xlsx):
-        parser.error("Provide --input and/or both --master-json and --master-xlsx.")
-
-    run_date = ""
-    jobs = []
-    outreach = []
-    notes = ""
+    run_date = args.date
+    data: dict = {}
     if args.input:
         with open(args.input, "r", encoding="utf-8") as f:
             data = json.load(f)
-        run_date = data.get("run_date", "")
-        jobs = data.get("jobs", [])
-        outreach = data.get("outreach", [])
-        notes = data.get("notes", "")
+        if not run_date:
+            run_date = data.get("run_date")
+    if not run_date:
+        run_date = datetime.date.today().isoformat()
 
-    job_headers = ["Date", "Company", "Job Title", "Portal", "Job URL", "Location / Mode", "Posted", "Match Score", "Status", "Notes"]
-    job_keys = ["date", "company", "title", "portal", "url", "location", "posted", "match_score", "status", "notes"]
+    prev_path, today_exists, seen_urls, seen_contacts, today_data = load_dedup_sets(args.trackers_dir, run_date)
 
-    outreach_headers = ["Date", "Company", "Contact Name", "Role / Team", "Channel", "Contact / Profile URL", "Subject", "Message Body", "Status"]
-    outreach_keys = ["date", "company", "contact_name", "role_team", "channel", "contact_url", "subject", "message_body", "status"]
+    if args.prev_context:
+        print(json.dumps({
+            "run_date": run_date,
+            "previous_json": prev_path,
+            "today_json": today_exists,
+            "seen_urls": sorted(seen_urls),
+            "seen_contacts": [list(c) for c in sorted(seen_contacts)],
+        }, indent=2, ensure_ascii=False))
+        return
 
-    if args.daily_xlsx:
-        summary_rows = [
-            ["Metric", "Value"],
-            ["Run Date", run_date],
-            ["New Jobs Found", str(len(jobs))],
-            ["Referral Contacts / Drafts", str(len(outreach))],
-            ["Notes", notes],
-        ]
+    if not args.input and not today_data:
+        parser.error("Provide --input (or --prev-context) when today's dated JSON does not exist yet.")
 
-        write_xlsx(
-            args.daily_xlsx,
-            [
-                ("Summary", summary_rows),
-                ("Jobs", normalize_rows(job_headers, jobs, job_keys)),
-                ("Referral Outreach", normalize_rows(outreach_headers, outreach, outreach_keys)),
-            ],
-        )
+    existing_jobs = [sanitize_job(j, run_date) for j in (today_data or {}).get("jobs", [])]
+    existing_outreach = [sanitize_outreach(o, run_date) for o in (today_data or {}).get("outreach", [])]
+    notes_parts = [n for n in [(today_data or {}).get("notes", ""), data.get("notes", "")] if n]
+    notes = " | ".join(notes_parts)
 
-    if args.master_json and args.master_xlsx:
-        if os.path.exists(args.master_json):
-            with open(args.master_json, "r", encoding="utf-8") as f:
-                master = json.load(f)
-        else:
-            master = {"runs": [], "jobs": [], "outreach": []}
+    templates = normalize_templates(data.get("message_templates") or (today_data or {}).get("message_templates"))
 
-        if args.input:
-            seen_urls = {j.get("url") for j in master["jobs"] if j.get("url")}
-            for j in jobs:
-                if j.get("url") not in seen_urls:
-                    master["jobs"].append(j)
-                    if j.get("url"):
-                        seen_urls.add(j["url"])
+    # Merge new jobs deduplicated against ONLY previous day's JSON + today's JSON
+    for raw_job in data.get("jobs", []):
+        job = sanitize_job(raw_job, run_date)
+        url = job.get("url")
+        if url and url in seen_urls:
+            continue
+        existing_jobs.append(job)
+        if url:
+            seen_urls.add(url)
 
-            seen_contacts = {
-                (o.get("company"), o.get("contact_name"), o.get("channel"), o.get("contact_url"))
-                for o in master["outreach"]
-            }
-            for o in outreach:
-                key = (o.get("company"), o.get("contact_name"), o.get("channel"), o.get("contact_url"))
-                if key not in seen_contacts:
-                    master["outreach"].append(o)
-                    seen_contacts.add(key)
+    # Merge new outreach rows without message_body
+    for raw_outreach in data.get("outreach", []):
+        item = sanitize_outreach(raw_outreach, run_date)
+        key = (item["company"], item["contact_name"], item["channel"], item["contact_url"])
+        if key in seen_contacts:
+            continue
+        existing_outreach.append(item)
+        seen_contacts.add(key)
 
-            master["runs"].append({
-                "run_date": run_date,
-                "new_jobs": len(jobs),
-                "new_outreach": len(outreach),
-                "notes": notes,
-            })
+    out_json_path = args.out_json or os.path.join(args.trackers_dir, f"job_hunt_{run_date}.json")
+    out_xlsx_path = args.out_xlsx or os.path.join(args.trackers_dir, f"Job_Hunt_Tracker_{run_date}.xlsx")
 
-            os.makedirs(os.path.dirname(os.path.abspath(args.master_json)), exist_ok=True)
-            with open(args.master_json, "w", encoding="utf-8") as f:
-                json.dump(master, f, indent=2, ensure_ascii=False)
-        elif master.get("runs"):
-            run_date = master["runs"][-1].get("run_date", "")
+    os.makedirs(os.path.dirname(os.path.abspath(out_json_path)), exist_ok=True)
+    output_doc = {
+        "run_date": run_date,
+        "previous_day_checked": prev_path,
+        "message_templates": templates,
+        "notes": notes,
+        "jobs": existing_jobs,
+        "outreach": existing_outreach,
+    }
+    with open(out_json_path, "w", encoding="utf-8") as f:
+        json.dump(output_doc, f, indent=2, ensure_ascii=False)
 
-        master_summary = [
-            ["Metric", "Value"],
-            ["Last Run Date", run_date],
-            ["Total Tracked Jobs", str(len(master["jobs"]))],
-            ["Total Referral Outreach", str(len(master["outreach"]))],
-            ["Total Runs", str(len(master["runs"]))],
-        ]
-        write_xlsx(
-            args.master_xlsx,
-            [
-                ("Summary", master_summary),
-                ("Jobs", normalize_rows(job_headers, master["jobs"], job_keys)),
-                ("Referral Outreach", normalize_rows(outreach_headers, master["outreach"], outreach_keys)),
-            ],
-        )
+    sheets = build_workbook_sheets(run_date, existing_jobs, existing_outreach, templates, notes)
+    write_xlsx(out_xlsx_path, sheets)
+
+    print(json.dumps({
+        "run_date": run_date,
+        "previous_day_checked": prev_path,
+        "json_written": out_json_path,
+        "xlsx_written": out_xlsx_path,
+        "jobs_count": len(existing_jobs),
+        "outreach_count": len(existing_outreach),
+    }, indent=2))
 
 
 if __name__ == "__main__":

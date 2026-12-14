@@ -1,0 +1,663 @@
+{
+  "run_date": "2026-12-13",
+  "previous_day_checked": null,
+  "message_templates": {
+    "gmail_draft": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the [Job Title] opening at [Company] and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: [link]\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+    "linkedin": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the [Job Title] opening at [Company] and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: [link]\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/"
+  },
+  "notes": "",
+  "jobs": [
+    {
+      "date": "2026-12-13",
+      "company": "Gartner",
+      "title": "Software Engineer (.NET / Full Stack)",
+      "portal": "LinkedIn / Careersat",
+      "url": "https://careersat.tech/jobs/gartner-software-engineer-2-4-yrs-in-csharp-dotnet-full-stack",
+      "location": "India (Hybrid)",
+      "posted": "Active (Dec 2026)",
+      "notes": "2-4 yrs C#/.NET full stack; strong fit for Sanjeev's 2+ YOE .NET profile"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Zelis",
+      "title": "Software Engineer - .NET Developer",
+      "portal": "Indeed",
+      "url": "https://in.indeed.com/q-dotnet-developer-2-years-experience-l-hyderabad,-telangana-jobs.html",
+      "location": "Hyderabad (Hybrid Remote)",
+      "posted": "Active (Dec 2026)",
+      "notes": "2-4 yrs C# and .NET"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Lumel",
+      "title": "Backend Developer - C#/.NET / Node.js",
+      "portal": "Indeed",
+      "url": "https://in.indeed.com/q-net-developer-2-years-experience-jobs.html",
+      "location": "Chennai (Remote / Hybrid)",
+      "posted": "Active (Dec 2026)",
+      "notes": "2-4 yrs C#/.NET + Node.js matches Sanjeev's exact stack"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Medi Assist",
+      "title": "Dot Net Developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/dot-net-developer-with-2-plus-years-experience-jobs-in-bangalore",
+      "location": "Bengaluru",
+      "posted": "Active (Dec 2026)",
+      "notes": "2-5 yrs .NET Core, ASP.NET Core, Web API"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "PB Partners",
+      "title": "Jr. Software Engineer (.NET)",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/dot-net-developer-with-2-plus-years-experience-jobs-46",
+      "location": "Gurugram",
+      "posted": "Active (Dec 2026)",
+      "notes": "1-3 yrs .NET in Gurugram (Sanjeev's current city)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Openbenchmarks (YC F24)",
+      "title": "Founding Engineer (AI + Backend)",
+      "portal": "Y Combinator (Work at a Startup)",
+      "url": "https://www.workatastartup.com/jobs/122213",
+      "location": "Remote (India)",
+      "posted": "Active (Dec 2026)",
+      "notes": "High-performance backend & AI infrastructure; remote India"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Strac (YC W22)",
+      "title": "Software Engineer",
+      "portal": "Y Combinator (Work at a Startup)",
+      "url": "https://www.workatastartup.com/jobs/87272",
+      "location": "India (Bengaluru / Pune / Mumbai)",
+      "posted": "Active (Dec 2026)",
+      "notes": "Backend/fullstack cloud & AWS architecture"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "CodeVyasa",
+      "title": "Dotnet Developer",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/dotnet-developer-at-codevyasa-4498729752",
+      "location": "Gurugram, Haryana (On-site)",
+      "posted": "2026-12-10",
+      "notes": "C#, .NET, ASP.NET, REST API, SQL, EF (stretch 4+ yrs listed; Gurugram)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "ANSR Global (American Airlines Tech Hub)",
+      "title": "Engineer, IT Software - FullStack [T500-31480]",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/engineer-it-software-fullstack-t500-31480-at-ansr-4501334049",
+      "location": "Hyderabad (On-site)",
+      "posted": "2026-12-11",
+      "notes": "C#, PostgreSQL, Redis, AWS, REST, Docker/K8s (stretch 4+ yrs listed)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Aon",
+      "title": "Software Engineer",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-at-aon-4501515012",
+      "location": "Bengaluru",
+      "posted": "2026-12-11",
+      "notes": "C++, Java, Python, JS, AWS/Cloud, CI/CD, Docker (~$11.6k USD est.)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Thinkbridge Software",
+      "title": "Senior Dotnet Developer",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/senior-dotnet-developer-at-thinkbridge-4499878068",
+      "location": "Remote (Pune base)",
+      "posted": "2026-12-08",
+      "notes": "C#, .NET, SQL, REST, Unit Testing (stretch 4-6 yrs; remote)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Colt Group",
+      "title": "Engineer, Application Development (.Net)",
+      "portal": "HiringCafe",
+      "url": "https://hiringcafe.com/job/engineer-application-development-net-colt-group-gurugram-haryana-05tg71ctjpyuoody",
+      "location": "Gurugram or Bangalore (On-site)",
+      "posted": "2026-12-10 (3d ago)",
+      "notes": "2-3 yrs ASP.NET, C#.NET, Web API, .NET Core; Direct portal: https://joblistings.colt.net/job/Gurugram-Engineer%2C-Application-Development-%28_Net%29/1464905233/"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "HubBroker",
+      "title": ".NET Developer Developer",
+      "portal": "HiringCafe",
+      "url": "https://hiringcafe.com/job/net-developer-developer-hubbroker-ahmedabad-gujarat-9mifli01q96zhq65",
+      "location": "Ahmedabad, Gujarat (On-site)",
+      "posted": "2026-12-11 (2d ago)",
+      "notes": "1-3 yrs .NET experience"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Harman International",
+      "title": "Associate Engineer - Dot Net Developer",
+      "portal": "HiringCafe",
+      "url": "https://hiringcafe.com/job/associate-engineer-dot-net-developer-harman-international-bangalore-8d6nfc95r4rsgg47",
+      "location": "Bangalore, Karnataka (On-site)",
+      "posted": "2026-12-07 (6d ago)",
+      "notes": "2-4 yrs C#, .NET Core, ASP.NET Core Web API, SQL"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "HOERBIGER",
+      "title": ".NET developer ( Junior Associate Software)",
+      "portal": "HiringCafe",
+      "url": "https://hiringcafe.com/job/net-developer-junior-associate-software-hoerbiger-pune-maharashtra-gbv0lg9r46lecmck",
+      "location": "Pune, Maharashtra (Hybrid)",
+      "posted": "2026-12-08 (5d ago)",
+      "notes": "1-2 yrs .NET, C#, Web API, SQL"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "NEC Software Solutions India",
+      "title": "Software Engineer / Senior Software Engineer - .Net, C#, MVC, JQuery",
+      "portal": "HiringCafe",
+      "url": "https://hiringcafe.com/classic?searchState=%7B%22searchQuery%22%3A%22.NET%22%7D",
+      "location": "Mumbai, Maharashtra (Hybrid)",
+      "posted": "2026-12-09 (4d ago)",
+      "notes": "2-4 yrs .NET Framework, C#, MVC, SQL"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Arise TechGlobal",
+      "title": "Software Engineer",
+      "portal": "LinkedIn Easy Apply",
+      "url": "https://www.linkedin.com/jobs/view/4499127244/",
+      "location": "Chennai, Tamil Nadu, India (On-site)",
+      "posted": "2026-12-11 (2d ago)",
+      "notes": "1-3 YOE, C#, .NET, PostgreSQL, AWS"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Secure",
+      "title": "Developer Projects (.NET) – Sehore",
+      "portal": "LinkedIn Easy Apply",
+      "url": "https://www.linkedin.com/jobs/view/4501305796/",
+      "location": "Sehore, Madhya Pradesh, India (On-site)",
+      "posted": "2026-12-11 (2d ago)",
+      "notes": "2-6 YOE, C#, ASP.NET, .NET Core, MVC, SQL; submitted 2 YOE, 15 LPA expected, 0d notice"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "TechWise Digital",
+      "title": "C# Developer (AI-Assisted Development)",
+      "portal": "LinkedIn Easy Apply",
+      "url": "https://www.linkedin.com/jobs/view/4500812308/",
+      "location": "Bengaluru, Karnataka, India (On-site)",
+      "posted": "2026-12-10 (3d ago)",
+      "notes": "3-5 YOE, C#, .NET, REST APIs, gRPC, AI-assisted dev tools"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Radancy",
+      "title": "Software Engineer- .Net Backend",
+      "portal": "LinkedIn Easy Apply",
+      "url": "https://www.linkedin.com/jobs/view/4500226671/",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-10 (4d ago)",
+      "notes": "C#, ASP.NET Core Web API, PostgreSQL, OAuth 2.0/JWT, distributed systems, Docker, CI/CD"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "RWS",
+      "title": "Software Engineer",
+      "portal": "LinkedIn Easy Apply",
+      "url": "https://www.linkedin.com/jobs/view/4499251104/",
+      "location": "Chennai, Tamil Nadu, India (Hybrid)",
+      "posted": "2026-12-07 (6d ago)",
+      "notes": "C#/.NET, web APIs, SQL, Azure, Docker, CI/CD"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Viraaj HR Solutions Private Limited",
+      "title": ".NET Developer",
+      "portal": "LinkedIn Easy Apply",
+      "url": "https://www.linkedin.com/jobs/view/4499707049/",
+      "location": "Telangana, India (On-site)",
+      "posted": "2026-12-10 (3d ago)",
+      "notes": "C#, ASP.NET Core, EF Core, SQL Server, REST APIs, Microservices, OAuth2/JWT (2M-3.5M INR/yr)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "UPS",
+      "title": "Intermediate Applications Developer- C#",
+      "portal": "External ATS (jobs-ups.com via LinkedIn/Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/intermediate-applications-developer-c%23-at-ups-4499384026",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted": "2026-12-10 (3d ago)",
+      "notes": "2+ yrs C#.NET, SQL, REST API; Candidate ID A261271976, Job App ID 44d86fe4c93490006d6718b5b6000001; ~$34.3k total comp est."
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Q3 technologies",
+      "title": ".NET Developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-net-developer-q3-infotech-private-limited-gurugram-2-to-3-years-111226926256",
+      "location": "Gurugram, Haryana",
+      "posted": "2026-12-11 (2d ago)",
+      "notes": "2-3 yrs C#, .NET Core, MVC, REST/SOAP, SQL Server, Microservices, Docker (Gurugram)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Kaizen SRA Technologies",
+      "title": "Dot Net Developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-dot-net-developer-kaizen-sra-technologies-bengaluru-1-to-3-years-111126922657",
+      "location": "Hybrid - Bengaluru",
+      "posted": "2026-12-09 (4d ago)",
+      "notes": "1-3 yrs C#.NET, PostgreSQL/MongoDB/CosmosDB, ASP.NET, .NET Core, REST APIs, Azure, CI/CD"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Infosys",
+      "title": "Dot Net Core Developer - 2-3yrs",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-dot-net-core-developer-2-3yrs-infosys-pune-chennai-bengaluru-2-to-3-years-200826032781",
+      "location": "Bengaluru, Pune, Chennai",
+      "posted": "2026-12-09 (4d ago)",
+      "notes": "2-3 yrs .NET Core, C#, Backend, ASP.NET, MVC"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Bajaj Finance",
+      "title": "Software Engineer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-software-engineer-bajaj-finance-limited-pune-2-to-7-years-111226927351",
+      "location": "Pune, Maharashtra",
+      "posted": "2026-12-11 (2d ago)",
+      "notes": "2+ yrs C#, ASP.NET Core, .NET Core, EF Core, LINQ, REST APIs, React JS, Azure DevOps"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Nagarro",
+      "title": "Senior Engineer (Dotnet Fullstack)",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-senior-engineer-dotnet-fullstack-nagarro-new-delhi-2-to-5-years-111126007822",
+      "location": "New Delhi / NCR",
+      "posted": "2026-12-09 (4d ago)",
+      "notes": "2-5 yrs .NET Fullstack; answered WFO = Yes, React YOE = 0 truthfully"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Spark",
+      "title": ".NET Developer",
+      "portal": "LinkedIn / Levels.fyi + Gmail Direct",
+      "url": "https://www.linkedin.com/jobs/view/net-developer-at-spark-4499323561",
+      "location": "Maregaon, Maharashtra, India",
+      "posted": "2026-12-10 (3d ago)",
+      "notes": "2+ yrs .NET, REST API; emailed info@spark.run with Sanjeev Resume - SDE .pdf"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Gartner",
+      "title": "Software Engineer (2-4 yrs in C#, DotNet Full Stack)",
+      "portal": "LinkedIn / Workday (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-2-4-yrs-in-c%23-dotnet-full-stack-at-gartner-4499770227",
+      "location": "Chennai, Tamil Nadu, India (Hybrid)",
+      "posted": "2026-12-10 (3d ago)",
+      "notes": "2-4 yrs C#, ASP.NET, EF, SQL (~$19.3k USD est.); Workday login wall at gartner.wd5.myworkdayjobs.com"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "CareStack",
+      "title": "Engineer",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/engineer-at-carestack%E2%84%A2-dental-practice-management-4499327432",
+      "location": "Trivandrum, Kerala, India (On-site)",
+      "posted": "2026-12-10 (3d ago)",
+      "notes": "2+ yrs .NET Core/ASP.NET, DSA/OOPS (~$14.7k USD est.)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Tachyon Technologies",
+      "title": "Software Engineer – Shared Libraries",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-%E2%80%93-shared-libraries-at-tachyon-technologies-4498721309",
+      "location": "Hyderabad, Telangana, India (Remote)",
+      "posted": "2026-12-10 (3d ago)",
+      "notes": "C#/.NET & C++ shared libraries, CI/CD, unit testing"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Capgemini",
+      "title": "Software Engineer",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-at-capgemini-4501357039",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-11 (2d ago)",
+      "notes": "1+ yr Software Engineering (~$5.1k-$16.1k USD est.)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Smart Energy Water",
+      "title": "Product Engineer",
+      "portal": "LinkedIn (via Levels.fyi)",
+      "url": "https://www.linkedin.com/jobs/view/product-engineer-at-smart-energy-water-4499334664",
+      "location": "Noida, Uttar Pradesh, India (On-site)",
+      "posted": "2026-12-10 (3d ago)",
+      "notes": "C#, .NET Core, LINQ, REST APIs, SQL, Docker/K8s"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "United Airlines",
+      "title": "Associate Full Stack Developer",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499847110/",
+      "location": "Gurugram, Haryana, India (Hybrid)",
+      "posted": "2026-12-08 (5d ago)",
+      "notes": "Full Stack in Gurugram; asks 4+ YOE"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Tenacious Hr Solution",
+      "title": "Dot Net Developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-dot-net-developer-tenacious-hr-solution-hyderabad-pune-chennai-2-to-7-years-081226001564",
+      "location": "Hyderabad / Pune / Chennai",
+      "posted": "2026-12-08 (5d ago)",
+      "notes": "2-7 yrs .NET Developer (8-18 LPA listed)"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "KogniVera",
+      "title": ".NET full-stack developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-net-full-stack-developer-kognivera-pune-0-to-6-years-111126008382",
+      "location": "Pune, Maharashtra",
+      "posted": "2026-12-08 (5d ago)",
+      "notes": "0-6 yrs .NET full-stack developer"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "GEP",
+      "title": "Dot NET Full-Stack Developers",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-dot-net-full-stack-developers-gep-naukri-e-hire-campaign-hyderabad-navi-mumbai-2-to-7-years-101226027702",
+      "location": "Hyderabad / Navi Mumbai",
+      "posted": "2026-12-10 (3d ago)",
+      "notes": "Naukri screening required 6+ mos practical Angular 2+ with no None option"
+    }
+  ],
+  "outreach": [
+    {
+      "date": "2026-12-13",
+      "company": "Gartner",
+      "contact_name": "Gartner India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / Software Engineering",
+      "channel": "LinkedIn + Gmail Draft",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=Gartner%20Talent%20Acquisition%20OR%20Software%20Engineer%20India",
+      "subject": "Referral Request: Software Engineer (.NET / Full Stack) - Gartner",
+      "template_used": "gmail_draft"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Zelis",
+      "contact_name": "Zelis India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / .NET Engineering",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=Zelis%20Talent%20Acquisition%20OR%20Software%20Engineer%20India",
+      "subject": "Referral Request: Software Engineer - .NET Developer - Zelis",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Lumel",
+      "contact_name": "Lumel India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / Backend Engineering",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=Lumel%20Talent%20Acquisition%20OR%20Software%20Engineer%20India",
+      "subject": "Referral Request: Backend Developer (C#/.NET) - Lumel",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Openbenchmarks (YC F24)",
+      "contact_name": "Fenil Suchak",
+      "role_team": "Founder",
+      "channel": "YC Work at a Startup",
+      "contact_url": "https://www.workatastartup.com/companies/openbenchmarks",
+      "subject": "Application & Interest: Founding Engineer (AI + Backend) - Openbenchmarks",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "CodeVyasa",
+      "contact_name": "CodeVyasa India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / .NET Engineering",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=CodeVyasa%20Talent%20Acquisition%20OR%20Dotnet%20India",
+      "subject": "Referral Request: Dotnet Developer - CodeVyasa",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Aon",
+      "contact_name": "Aon Bengaluru Recruiter / Engineer",
+      "role_team": "Talent Acquisition / Software Engineering",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=Aon%20Talent%20Acquisition%20OR%20Software%20Engineer%20India",
+      "subject": "Referral Request: Software Engineer - Aon",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Colt Group",
+      "contact_name": "Colt Technology Services India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / Application Development",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=Colt%20Technology%20Services%20Talent%20Acquisition%20OR%20Dotnet%20Gurugram",
+      "subject": "Referral Request: Engineer, Application Development (.Net) - Colt Group",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Harman International",
+      "contact_name": "Harman India Recruiter / Engineer",
+      "role_team": "Talent Acquisition / .NET Engineering",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/search/results/people/?keywords=HARMAN%20India%20Talent%20Acquisition%20OR%20Software%20Engineer",
+      "subject": "Referral Request: Associate Engineer - Dot Net Developer - Harman International",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Colt Group",
+      "contact_name": "Jayanti Verma",
+      "role_team": "Talent Acquisition Optimization Lead",
+      "channel": "LinkedIn InMail (with Resume PDF)",
+      "contact_url": "https://www.linkedin.com/in/jayanti-verma-1a0a9335/",
+      "subject": "Referral Request: Engineer, Application Development (.Net) - Colt Group",
+      "template_used": "gmail_draft"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Spark",
+      "contact_name": "Spark Team",
+      "role_team": "Hiring / General Contact (info@spark.run)",
+      "channel": "Gmail (Resume Attached)",
+      "contact_url": "mailto:info@spark.run",
+      "subject": "Referral & Application: .NET Developer - Spark",
+      "template_used": "gmail_draft"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Secure",
+      "contact_name": "Dhruv Shrimal",
+      "role_team": "Sr. Human Resource Officer 2 (dhruv.shrimal@securemeters.com)",
+      "channel": "Gmail (Resume Attached)",
+      "contact_url": "mailto:dhruv.shrimal@securemeters.com",
+      "subject": "Referral Request: Developer Projects (.NET) - Secure",
+      "template_used": "gmail_draft"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "RWS",
+      "contact_name": "Ananthakumar Jayakumar",
+      "role_team": "Software Engineer",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/ananthakumarj/",
+      "subject": "Referral Request: Software Engineer - RWS",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "RWS",
+      "contact_name": "Laura Gale",
+      "role_team": "Senior Manager Global Talent Acquisition",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/laura-gale-42037533/",
+      "subject": "Referral Request: Software Engineer - RWS",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Secure",
+      "contact_name": "Dhruv Shrimal",
+      "role_team": "Sr. Human Resource Officer 2",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/dhruv-shrimal-7ab413109/",
+      "subject": "Referral Request: Developer Projects (.NET) - Secure",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Radancy",
+      "contact_name": "Gaurav Mundhada",
+      "role_team": "Full Stack Engineer .NET",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/gaurav-mundhada-0692861a2/",
+      "subject": "Referral Request: Software Engineer- .Net Backend - Radancy",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Radancy",
+      "contact_name": "Suhas Srinivas",
+      "role_team": "Team Lead Web Developer & Designer",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/suhas-srinivas-045160141/",
+      "subject": "Referral Request: Software Engineer- .Net Backend - Radancy",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Bajaj Finance",
+      "contact_name": "Sachin Mishra",
+      "role_team": "Software Development Engineer",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/sachin-mishra-849a16229/",
+      "subject": "Referral Request: Software Engineer - Bajaj Finance",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Bajaj Finance",
+      "contact_name": "Chirag Chandorikar",
+      "role_team": "Software Engineer",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/chiragchandorikar/",
+      "subject": "Referral Request: Software Engineer - Bajaj Finance",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Q3 technologies",
+      "contact_name": "Owais Masood",
+      "role_team": "Associate Director Engineering",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/owais-masood-32a0a013/",
+      "subject": "Referral Request: .NET Developer - Q3 technologies",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Gartner",
+      "contact_name": "Abhishek Kumar",
+      "role_team": "Senior Software Engineer",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/abhishek-kumar-sep1991/",
+      "subject": "Referral Request: Software Engineer (2-4 yrs in C#, DotNet Full Stack) - Gartner",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Gartner",
+      "contact_name": "Mukesh Kumar",
+      "role_team": "SDE 3",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/mukesh-kumar-99b500156/",
+      "subject": "Referral Request: Software Engineer (2-4 yrs in C#, DotNet Full Stack) - Gartner",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "UPS",
+      "contact_name": "Vigneshwer Sekar",
+      "role_team": "Intermediate Application Developer",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/vigneshwer-sekar-450823126/",
+      "subject": "Referral Request: Intermediate Applications Developer- C# - UPS",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "UPS",
+      "contact_name": "Jayramanasundhar S",
+      "role_team": "Associate Application Developer",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/jayramanasundhar/",
+      "subject": "Referral Request: Intermediate Applications Developer- C# - UPS",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "ARi",
+      "contact_name": "Elakiya Nagarajan",
+      "role_team": "Senior Associate (Recruiter)",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/in/elakiya-nagarajan-4730031b6/",
+      "subject": "Referral Request: Software Engineer - ARi / Arise",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Q3 technologies",
+      "contact_name": "Roshni P.",
+      "role_team": "TA Executive",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/in/roshni-p-73a2b3197/",
+      "subject": "Referral Request: .NET Developer - Q3 technologies",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Gartner",
+      "contact_name": "Pankhuri Mohan",
+      "role_team": "Talent Acquisition / Job Poster",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/in/pankhuri-mohan/",
+      "subject": "Referral Request: Software Engineer (2-4 yrs in C#, DotNet Full Stack) - Gartner",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "UPS",
+      "contact_name": "Sampurna (Megha) Mandal",
+      "role_team": "Software Engineer (Daffodil Software alum)",
+      "channel": "LinkedIn",
+      "contact_url": "https://www.linkedin.com/in/megha-mandal/",
+      "subject": "Referral Request: Intermediate Applications Developer- C# - UPS",
+      "template_used": "linkedin"
+    }
+  ]
+}

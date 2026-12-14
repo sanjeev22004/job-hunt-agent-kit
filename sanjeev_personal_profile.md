@@ -127,16 +127,30 @@ Software Developer with experience in designing scalable microservices and high-
 - **Notice Period:** 'immediate joiner'  
 
 ### Job Search Workflow & Outreach Preferences 
-- **Preferred Job Sources:** LinkedIn, Naukri , company career pages
-- **Job Freshness:** Prefer postings ≤ 2 days old; maximum acceptable age 3 days
+- **Guardrails & Screening FAQ:** Follow `guardrails.md` for all execution rules and `mostly_asked_question.md` for standardized/assumed form answers.
+- **Preferred Job Sources:** LinkedIn, Naukri, company career pages
+- **Job Freshness:** Strictly postings ≤ 2 days old only
 - **Primary Domain:** Software Engineering
 - **Output Language:** English (`en`)
 - **Outreach Style & Rules:**
-  - Concise referral messages with given templet.
+  - Use **only** Sanjeev's referral template below for both Gmail (emails/drafts) and LinkedIn messages:
+  ```text
+  Hi [Name],
+
+  I'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the [Job Title] opening at [Company] and feel my profile is a good fit. Would you be open to referring me?
+
+  Here's the job link: [link]
+
+  I'm happy to share my resume or any other details you need. Thanks a lot!
+
+  Sanjeev Prasad
+  sanjeevprasad2004@gmail.com | 7546022671
+  LinkedIn: https://www.linkedin.com/in/sanjeev2004/
+  ```
   - Contact targets per company: up to 3 Recruiting Team (Technical Recruiter, Talent Acquisition, Hiring Manager), up to 3 Engineering Team (Software Engineer Dept), up to 3 Junior Engineers (ASE / SDE I).
   - **Strict Rule:** Never fabricate email addresses or contact information; only use publicly available contacts.
   - **AI Assistant Interaction Rules:**
-    - Use Sanjeev's resume/profile (that will be in pdf form) from context automatically without asking him to re-upload.
+    - Use Sanjeev's resume/profile (`Sanjeev Resume - SDE .pdf`) from context automatically without asking him to re-upload.
     
 
 

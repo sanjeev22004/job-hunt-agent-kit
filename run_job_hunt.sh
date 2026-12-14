@@ -32,11 +32,11 @@ install_kit() {
     "agentapi",
     "new-conversation",
     "--",
-    "Read $CONFIG_DIR/skills/job-hunt/SKILL.md and $SOURCE_DIR/sanjeev_personal_profile.md, then execute the daily job hunt workflow. Search LinkedIn, Naukri, HiringCafe, Y Combinator, Indeed, and other public job sites for fresh matching .NET/C# Backend and Mid-Level SDE roles in India or Remote India. Deduplicate against $SOURCE_DIR/master_tracker.json. Find publicly listed referral contacts (never fabricate emails) and prepare/send outreach using Sanjeev's multi-line template (Daffodil Software, always attach resume). Update $SOURCE_DIR/master_tracker.json and $SOURCE_DIR/Job_Hunt_Tracker.xlsx, and batch-sync new rows to Google Sheets ($SOURCE_DIR/gsheets_config.json) once at the end."
+    "Read $CONFIG_DIR/skills/job-hunt/SKILL.md, $SOURCE_DIR/guardrails.md, $SOURCE_DIR/sanjeev_personal_profile.md, and $SOURCE_DIR/mostly_asked_question.md, then execute the daily job hunt workflow. Run export_excel.py --prev-context to read ONLY the previous day's JSON in $SOURCE_DIR/trackers. Target ONLY 2 fresh (<= 2 days old) matching .NET/C# Backend and Mid-Level SDE roles (apply and ask for referrals only; forget about discovering backlogs and do not trace status of applied applications). Use ONLY Sanjeev's referral template (Daffodil Software, always attach resume) for Gmail and LinkedIn. Record any assumed screening answers in $SOURCE_DIR/mostly_asked_question.md. Save today's dated JSON and dated Excel via export_excel.py (storing only 2 message templates—1 gmail_draft, 1 linkedin—without message_body per outreach row), and batch-sync to Google Sheets ($SOURCE_DIR/gsheets_config.json) once at the end if available."
   ],
   "restart_policy": "always",
   "display_name": "Daily Job Hunt & Referral Outreach",
-  "description": "Every day at 12:00 PM (Asia/Kolkata), searches public job portals for matching .NET/Backend SDE roles, prepares outreach, updates the tracker, and syncs Google Sheets once.",
+  "description": "Every day at 12:00 PM (Asia/Kolkata), applies to 2 fresh (<=2d) matching .NET/Backend SDE roles, requests referrals, logs dated JSON/Excel trackers, and syncs Google Sheets once.",
   "agent_permissions": {
     "workspace_uris": [
       "file://$SOURCE_DIR"
@@ -48,6 +48,7 @@ install_kit() {
       "read_file($CONFIG_DIR/plugins/gmail/skills/gmail)",
       "read_file($CONFIG_DIR/plugins/gsheets/skills/gsheets)",
       "command(python3 $CONFIG_DIR/skills/job-hunt/scripts/export_excel.py)",
+      "command(python3 $SOURCE_DIR/.agents/skills/job-hunt/scripts/export_excel.py)",
       "command(gmail readonly)",
       "command(gmail mutate create-draft)",
       "command(gsheets readonly)",
