@@ -38,7 +38,7 @@ Software Developer with experience in designing scalable microservices and high-
 
 ## 3. Work Experience
 
-### Unthinkable Solutions LLP
+### Daffodil Software
 - **Title:** Software Development Engineer
 - **Location:** Gurugram, India
 - **Duration:** January 2025 – Present
@@ -59,7 +59,7 @@ Software Developer with experience in designing scalable microservices and high-
 ## 4. Personal Projects
 
 ### Swift Mart | E-commerce
-- **Repository:** https://github.com/sanjeev22004/swiftMart *(also referenced as https://github.com/sanjeev2004/swiftMart in `cv.md` / `profile.yml`)*
+- **Repository:** https://github.com/sanjeev22004/swiftMart
 - **Highlights:**
   - **E-commerce Microservices Architecture:** Developed a modular e-commerce system using the .NET Core ecosystem and PostgreSQL, implementing JWT-based security for granular role-based access control (RBAC).
   - **AI & Semantic Search:** Engineered a semantic search architecture utilizing vector embeddings, enabling low-latency product discovery and similarity search.
@@ -69,11 +69,11 @@ Software Developer with experience in designing scalable microservices and high-
 
 ## 5. Technical Skills & Academic Coursework
 
-- **Programming Languages:** C#, C++, C, JavaScript, SQL
+- **Programming Languages:** C#, C++, C, JavaScript, SQL, Python
 - **Frameworks & Technologies:** .NET, .NET Core, ASP.NET Core, Entity Framework Core, gRPC, RESTful APIs, Node.js, Express, Redis, JWT, OAuth 2.0, HTML, CSS, Bootstrap
 - **Databases:** PostgreSQL, MySQL, MongoDB, MS SQL Server, AWS DocumentDB
 - **Cloud, Observability & DevOps Tools:** AWS (SQS, S3, Cognito, AppConfig, CloudWatch, DocumentDB), Jaeger, OpenTelemetry, Prometheus, Grafana, SonarQube, Git, GitHub, Visual Studio Code
-- **Core CS Coursework:** Data Structures and Algorithms (DSA), Database Management Systems (DBMS), Object-Oriented Programming (OOPS), Computer Networks (CN), Operating Systems (OS)
+- **Core CS Coursework:** Data Structures and Algorithms (DSA), Database Management Systems (DBMS), Object-Oriented Programming (OOPS), Computer Networks (CN), Operating Systems (OS), Artificial Intelligence (AI)
 
 ---
 
@@ -128,12 +128,12 @@ Software Developer with experience in designing scalable microservices and high-
 
 ### Job Search Workflow & Outreach Preferences 
 - **Preferred Job Sources:** LinkedIn, Naukri , company career pages
-- **Job Freshness:** Prefer postings ≤ 3 days old; maximum acceptable age 15 days
+- **Job Freshness:** Prefer postings ≤ 2 days old; maximum acceptable age 3 days
 - **Primary Domain:** Software Engineering
 - **Output Language:** English (`en`)
 - **Outreach Style & Rules:**
-  - Concise referral messages (~80–150 words) alternating between direct value proposition and tech/culture engagement templates.
-  - Contact targets per company: up to 5 Recruiting Team (Technical Recruiter, Talent Acquisition, Hiring Manager), up to 5 Engineering Team (Software Engineer Dept), up to 5 Junior Engineers (ASE / SDE I).
+  - Concise referral messages with given templet.
+  - Contact targets per company: up to 3 Recruiting Team (Technical Recruiter, Talent Acquisition, Hiring Manager), up to 3 Engineering Team (Software Engineer Dept), up to 3 Junior Engineers (ASE / SDE I).
   - **Strict Rule:** Never fabricate email addresses or contact information; only use publicly available contacts.
   - **AI Assistant Interaction Rules:**
     - Use Sanjeev's resume/profile (that will be in pdf form) from context automatically without asking him to re-upload.

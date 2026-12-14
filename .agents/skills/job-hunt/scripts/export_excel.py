@@ -129,19 +129,26 @@ def normalize_rows(headers: list[str], items: list[dict], keys: list[str]) -> li
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Export Job Hunt JSON data to Excel (.xlsx).")
-    parser.add_argument("--input", required=True, help="Path to JSON input file.")
-    parser.add_argument("--daily-xlsx", required=True, help="Output path for dated Excel report.")
-    parser.add_argument("--master-json", help="Optional cumulative master JSON path to merge/deduplicate.")
-    parser.add_argument("--master-xlsx", help="Optional cumulative master Excel output path.")
+    parser.add_argument("--input", help="Optional path to run JSON input file to merge into master.")
+    parser.add_argument("--daily-xlsx", help="Optional output path for dated Excel report.")
+    parser.add_argument("--master-json", help="Cumulative master JSON path to merge/deduplicate.")
+    parser.add_argument("--master-xlsx", help="Cumulative master Excel output path.")
     args = parser.parse_args()
 
-    with open(args.input, "r", encoding="utf-8") as f:
-        data = json.load(f)
+    if not args.input and not (args.master_json and args.master_xlsx):
+        parser.error("Provide --input and/or both --master-json and --master-xlsx.")
 
-    run_date = data.get("run_date", "")
-    jobs = data.get("jobs", [])
-    outreach = data.get("outreach", [])
-    notes = data.get("notes", "")
+    run_date = ""
+    jobs = []
+    outreach = []
+    notes = ""
+    if args.input:
+        with open(args.input, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        run_date = data.get("run_date", "")
+        jobs = data.get("jobs", [])
+        outreach = data.get("outreach", [])
+        notes = data.get("notes", "")
 
     job_headers = ["Date", "Company", "Job Title", "Portal", "Job URL", "Location / Mode", "Posted", "Match Score", "Status", "Notes"]
     job_keys = ["date", "company", "title", "portal", "url", "location", "posted", "match_score", "status", "notes"]
@@ -149,22 +156,23 @@ def main() -> None:
     outreach_headers = ["Date", "Company", "Contact Name", "Role / Team", "Channel", "Contact / Profile URL", "Subject", "Message Body", "Status"]
     outreach_keys = ["date", "company", "contact_name", "role_team", "channel", "contact_url", "subject", "message_body", "status"]
 
-    summary_rows = [
-        ["Metric", "Value"],
-        ["Run Date", run_date],
-        ["New Jobs Found", str(len(jobs))],
-        ["Referral Contacts / Drafts", str(len(outreach))],
-        ["Notes", notes],
-    ]
+    if args.daily_xlsx:
+        summary_rows = [
+            ["Metric", "Value"],
+            ["Run Date", run_date],
+            ["New Jobs Found", str(len(jobs))],
+            ["Referral Contacts / Drafts", str(len(outreach))],
+            ["Notes", notes],
+        ]
 
-    write_xlsx(
-        args.daily_xlsx,
-        [
-            ("Summary", summary_rows),
-            ("Jobs", normalize_rows(job_headers, jobs, job_keys)),
-            ("Referral Outreach", normalize_rows(outreach_headers, outreach, outreach_keys)),
-        ],
-    )
+        write_xlsx(
+            args.daily_xlsx,
+            [
+                ("Summary", summary_rows),
+                ("Jobs", normalize_rows(job_headers, jobs, job_keys)),
+                ("Referral Outreach", normalize_rows(outreach_headers, outreach, outreach_keys)),
+            ],
+        )
 
     if args.master_json and args.master_xlsx:
         if os.path.exists(args.master_json):
@@ -173,33 +181,36 @@ def main() -> None:
         else:
             master = {"runs": [], "jobs": [], "outreach": []}
 
-        seen_urls = {j.get("url") for j in master["jobs"] if j.get("url")}
-        for j in jobs:
-            if j.get("url") not in seen_urls:
-                master["jobs"].append(j)
-                if j.get("url"):
-                    seen_urls.add(j["url"])
+        if args.input:
+            seen_urls = {j.get("url") for j in master["jobs"] if j.get("url")}
+            for j in jobs:
+                if j.get("url") not in seen_urls:
+                    master["jobs"].append(j)
+                    if j.get("url"):
+                        seen_urls.add(j["url"])
 
-        seen_contacts = {
-            (o.get("company"), o.get("contact_name"), o.get("channel"), o.get("contact_url"))
-            for o in master["outreach"]
-        }
-        for o in outreach:
-            key = (o.get("company"), o.get("contact_name"), o.get("channel"), o.get("contact_url"))
-            if key not in seen_contacts:
-                master["outreach"].append(o)
-                seen_contacts.add(key)
+            seen_contacts = {
+                (o.get("company"), o.get("contact_name"), o.get("channel"), o.get("contact_url"))
+                for o in master["outreach"]
+            }
+            for o in outreach:
+                key = (o.get("company"), o.get("contact_name"), o.get("channel"), o.get("contact_url"))
+                if key not in seen_contacts:
+                    master["outreach"].append(o)
+                    seen_contacts.add(key)
 
-        master["runs"].append({
-            "run_date": run_date,
-            "new_jobs": len(jobs),
-            "new_outreach": len(outreach),
-            "notes": notes,
-        })
+            master["runs"].append({
+                "run_date": run_date,
+                "new_jobs": len(jobs),
+                "new_outreach": len(outreach),
+                "notes": notes,
+            })
 
-        os.makedirs(os.path.dirname(os.path.abspath(args.master_json)), exist_ok=True)
-        with open(args.master_json, "w", encoding="utf-8") as f:
-            json.dump(master, f, indent=2, ensure_ascii=False)
+            os.makedirs(os.path.dirname(os.path.abspath(args.master_json)), exist_ok=True)
+            with open(args.master_json, "w", encoding="utf-8") as f:
+                json.dump(master, f, indent=2, ensure_ascii=False)
+        elif master.get("runs"):
+            run_date = master["runs"][-1].get("run_date", "")
 
         master_summary = [
             ["Metric", "Value"],
