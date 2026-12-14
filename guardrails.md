@@ -4,9 +4,10 @@ All AI agents executing Sanjeev's job hunt workflow MUST follow these guardrails
 
 ---
 
-## 1. Run Scope & Daily Cap
-- **2 Jobs Per Run  (Apply + Referral):** Target **20+ fresh matching jobs from diffrent sites** per run.
-- **Forget About Discovering:** Do **not** build discovery backlogs or log unapplied `"Discovered"` jobs. Find qualifying jobs, apply , and request referrals .
+## 1. Run Scope (No 20-Job Restriction)
+- **Apply & Request Referrals Across Sites (No 20-Job Cap):** Target **20+ fresh matching jobs from different sites** per run (not restricted to 20 jobs).
+- **Target Job Websites:** `LinkedIn`, `Naukri`, `HiringCafe`, `YC Work at a Startup`, `Indeed`, `quantmloop.ai` (`https://quantmloop.ai`), and direct company career pages.
+- **Forget About Discovering:** Do **not** build discovery backlogs or log unapplied `"Discovered"` jobs. Find qualifying jobs, apply, and request referrals.
 - **No Status Tracing:** Do **not** trace, poll, check, or update the post-application status of already-applied jobs (do not check LinkedIn Applied Jobs, Naukri application status, Workday portals, or email for application updates).
 
 ---

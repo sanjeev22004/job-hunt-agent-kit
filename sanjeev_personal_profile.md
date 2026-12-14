@@ -114,7 +114,7 @@ Software Developer with experience in designing scalable microservices and high-
 
 ### Exclusions (Do NOT Target)
 - **Excluded Seniority/Role Types:** Internships, Graduate/Fresher programs, Manager, Director, VP, QA-only, Tester
-- **Excluded Tech Stacks (per `portals.yml`):** iOS, Android, PHP, Ruby, Embedded, Firmware, FPGA, ASIC, Blockchain, Web3, Crypto, Salesforce Admin, SAP, Oracle EBS, Mainframe, COBOL
+- **Excluded Tech Stacks:** iOS, Android, PHP, Ruby, Embedded, Firmware, FPGA, ASIC, Blockchain, Web3, Crypto, Salesforce Admin, SAP, Oracle EBS, Mainframe, COBOL
 
 ### Location, Work Mode & Visa Authorization
 - **Location Preference:** Remote (India) OR Hybrid / On-site anywhere in India
@@ -128,7 +128,7 @@ Software Developer with experience in designing scalable microservices and high-
 
 ### Job Search Workflow & Outreach Preferences 
 - **Guardrails & Screening FAQ:** Follow `guardrails.md` for all execution rules and `mostly_asked_question.md` for standardized/assumed form answers.
-- **Preferred Job Sources:** LinkedIn, Naukri, company career pages
+- **Preferred Job Sources:** LinkedIn, Naukri, HiringCafe, YC Work at a Startup, Indeed, `quantmloop.ai` (`https://quantmloop.ai`), and company career pages
 - **Job Freshness:** Strictly postings ≤ 2 days old only
 - **Primary Domain:** Software Engineering
 - **Output Language:** English (`en`)

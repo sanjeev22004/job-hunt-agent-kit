@@ -29,15 +29,15 @@ Resolve `<SOURCE_DIR>` as the folder containing `sanjeev_personal_profile.md` (d
    - On **external portals/ATS forms** requiring a file upload and on **all referral messages/emails**, use `<SOURCE_DIR>/Sanjeev Resume - SDE .pdf`.
 
 ### Key Guardrails Summary (Full Rules in `guardrails.md`)
-- 
+- **No 20-Job Restriction:** Target **20+ fresh matching jobs** across different sites per run (apply to all qualifying roles found).
 - **Strict Freshness:** Only postings **<= 2 days old**.
 - **No Status Tracing:** Never check, poll, or update post-application status of previously applied jobs.
 - **Targeting:** `.NET Developer`, `Backend Engineer (.NET / C#)`, `.NET Full Stack Developer`, `SDE / Mid-Level`, `Backend Engineer` (1–5 YOE, positioned as 2+ YOE), Remote India or India Hybrid/On-site, `₹9L–₹25L+` (`15 LPA` expected), immediate joiner (`0` days), no foreign visa sponsorship. Exclude Intern/Fresher/Manager/Director/VP/QA-only and excluded stacks listed in `guardrails.md`.
 
 ## 2. Select & Apply to Fresh Jobs (<= 2 Days Old)
 
-1. Search LinkedIn, Naukri, HiringCafe, YC Work at a Startup, Indeed, or company career pages only until you have **2** qualifying roles posted **<= 2 days ago** whose URLs are not in the previous day's (or today's) JSON.
-2. Apply immediately to those 2 jobs via browser (or verified direct email if that is the application method):
+1. Search LinkedIn, Naukri, HiringCafe, YC Work at a Startup, Indeed, `quantmloop.ai` (`https://quantmloop.ai`), and company career pages for qualifying roles posted **<= 2 days ago** whose URLs are not in the previous day's (or today's) JSON (target **20+ fresh matching jobs** across different sites).
+2. Apply immediately to each qualifying job via browser (or verified direct email if that is the application method):
    - Use inbuilt resume on LinkedIn Easy Apply / Naukri; upload `Sanjeev Resume - SDE .pdf` on external ATS forms.
    - **Screening Questions (`mostly_asked_question.md`):** Check `mostly_asked_question.md` first and reuse recorded answers. If a form requires a detail not in `sanjeev_personal_profile.md` (and you assume/fabricate a value), **append the Q&A to `mostly_asked_question.md` immediately** so future runs stay consistent.
    - Pause only for login walls, 2FA, or CAPTCHAs.
@@ -74,7 +74,7 @@ LinkedIn: https://www.linkedin.com/in/sanjeev2004/
 
 ## 4. Write Dated JSON & Dated Excel Tracker (No `message_body` Per Row)
 
-1. Build a temporary payload `/tmp/job_hunt_run.json` containing `run_date`, `notes`, `jobs` (only the 2 applied jobs, without post-application `status` tracing), and `outreach` rows (with `channel`, `template_used`: `"gmail_draft"` or `"linkedin"`, **never** repeating `message_body` on every row).
+1. Build a temporary payload `/tmp/job_hunt_run.json` containing `run_date`, `notes`, `jobs` (the applied jobs, without post-application `status` tracing), and `outreach` rows (with `channel`, `template_used`: `"gmail_draft"` or `"linkedin"`, **never** repeating `message_body` on every row).
 2. Run `export_excel.py` to create today's dated JSON and dated Excel workbook (which stores **only 2 templates** — 1 `gmail_draft`, 1 `linkedin` — in `message_templates` and `Templates <YYYY-MM-DD>`, and names the main sheets with the date: `Jobs <YYYY-MM-DD>`, `Outreach <YYYY-MM-DD>`, `Templates <YYYY-MM-DD>`, `Summary <YYYY-MM-DD>`):
    ```bash
    python3 "<SOURCE_DIR>/.agents/skills/job-hunt/scripts/export_excel.py" \
