@@ -1,0 +1,513 @@
+{
+  "run_date": "2026-12-14",
+  "previous_day_checked": "trackers/job_hunt_2026-12-13.json",
+  "message_templates": {
+    "gmail_draft": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the [Job Title] opening at [Company] and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: [link]\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/",
+    "linkedin": "Hi [Name],\n\nI'm Sanjeev, a Software Development Engineer at Daffodil Software with around 2 years of experience. I came across the [Job Title] opening at [Company] and feel my profile is a good fit. Would you be open to referring me?\n\nHere's the job link: [link]\n\nI'm happy to share my resume or any other details you need. Thanks a lot!\n\nSanjeev Prasad\nsanjeevprasad2004@gmail.com | 7546022671\nLinkedIn: https://www.linkedin.com/in/sanjeev2004/"
+  },
+  "notes": "Applied to 25 fresh (<= 2 days old) matching .NET/C# Backend and SDE roles across LinkedIn (13), Naukri (10), and HiringCafe / Company ATS (2: Siemens Healthineers, UnitedHealth Group Taleo Guest). YC Work at a Startup and Indeed India were login-gated; Outsourced Pro Global (JazzHR) hit reCAPTCHA; quantmloop.ai failed DNS resolution. Sent 25 referral outreach requests (4 Gmail emails with Sanjeev Resume - SDE .pdf attached + 21 LinkedIn DMs/Connection Notes) using only Sanjeev's referral template.",
+  "jobs": [
+    {
+      "date": "2026-12-14",
+      "company": "Coupa",
+      "title": "Software Engineer (.NET) - 11763 (Hyderabad)",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499944884/",
+      "location": "Hyderabad, Telangana, India (Hybrid)",
+      "posted": "1 hour ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Gala Solutions",
+      "title": "Dotnet Developer",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499920109/",
+      "location": "India (Remote)",
+      "posted": "16 hours ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Signant Health",
+      "title": "Software Engineer - AI Accelerated Development",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4441278581/",
+      "location": "Bengaluru, Karnataka, India (On-site)",
+      "posted": "Reposted 14 hours ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "CXO Inc",
+      "title": "Software Engineer",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499953142/",
+      "location": "Hyderabad, Telangana, India (Remote)",
+      "posted": "2 hours ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "AI Vidya",
+      "title": "Software Engineer",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499942108/",
+      "location": "Hyderabad, Telangana, India (Remote)",
+      "posted": "2 hours ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "InterviewCall",
+      "title": "Product Engineers - 2",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499902367/",
+      "location": "Bengaluru, Karnataka, India (On-site)",
+      "posted": "8 minutes ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "PhonePe",
+      "title": "Software Engineer (3-5)",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4475286970/",
+      "location": "Bengaluru, Karnataka, India (On-site)",
+      "posted": "Reposted 19 hours ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Arise TechGlobal",
+      "title": "Product Engineer",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4500946608/",
+      "location": "Pune City, Maharashtra, India (On-site)",
+      "posted": "4 hours ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Prepay Nation",
+      "title": "Full-Stack .NET Engineer",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499967639/",
+      "location": "Thane, Maharashtra, India (On-site)",
+      "posted": "1 hour ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Your Website I/O",
+      "title": "Software Engineer",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499948294/",
+      "location": "Hyderabad, Telangana, India (Remote)",
+      "posted": "2 hours ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "RiVirtual India",
+      "title": "Software Engineer",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499943093/",
+      "location": "Hyderabad, Telangana, India (Remote)",
+      "posted": "10 hours ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Infoxnex",
+      "title": "Junior Software Engineer – Software, Cloud & DevSecOps",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499952801/",
+      "location": "Pune City, Maharashtra, India (On-site)",
+      "posted": "2 hours ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Nuvo Aeon Diamond & Jewellery Pvt. Ltd.",
+      "title": "Software Engineer",
+      "portal": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499974264/",
+      "location": "Mumbai, Maharashtra, India (On-site)",
+      "posted": "2 hours ago",
+      "notes": "Applied via Easy Apply (inbuilt resume)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Impact Analytics",
+      "title": "Software Engineer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-software-engineer-impact-analytics-bengaluru-1-to-3-years-141226014536",
+      "location": "Hybrid - Bengaluru",
+      "posted": "Just now",
+      "notes": "Applied via Naukri inbuilt resume"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Client of IndiHire (Indihire Consultants)",
+      "title": "C# Developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-c-developer-indihire-consultants-bengaluru-3-to-5-years-111226025435",
+      "location": "Bengaluru",
+      "posted": "2 days ago",
+      "notes": "Applied via Naukri inbuilt resume"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Intellect Design Arena",
+      "title": "Dot Net Developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-dot-net-developer-intellect-design-arena-chennai-3-to-5-years-111226026368",
+      "location": "Chennai",
+      "posted": "2 days ago",
+      "notes": "Applied via Naukri inbuilt resume"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "GreyOrange",
+      "title": "SDE-2 (Software Development Engineer-2)",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-sde-2-software-development-engineer-2-greyorange-gurugram-3-to-5-years-121226015610",
+      "location": "Gurugram",
+      "posted": "1 day ago",
+      "notes": "Applied via Naukri inbuilt resume"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Dataflow",
+      "title": "Senior Software Development Engineer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-senior-software-development-engineer-dataflow-bengaluru-3-to-5-years-121226008448",
+      "location": "Bengaluru (Bellandur)",
+      "posted": "2 days ago",
+      "notes": "Applied via Naukri inbuilt resume"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Persistent Systems",
+      "title": "Software developer (C#.Net Developer)",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-software-developer-persistent-pune-2-to-5-years-141226016227",
+      "location": "Pune",
+      "posted": "Just now",
+      "notes": "Applied via Naukri inbuilt resume"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Shashwath Solution",
+      "title": "Software Development Executive - 1 ( SDE-1 )",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-software-development-executive-1-sde-1-shashwath-solution-noida-1-to-3-years-141226914809",
+      "location": "Noida",
+      "posted": "Just now",
+      "notes": "Applied via Naukri inbuilt resume"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Myraid",
+      "title": "Founding Developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-founding-developer-myraid-bengaluru-1-to-3-years-141226011358",
+      "location": "Bengaluru (Yelahanka)",
+      "posted": "Few hours ago",
+      "notes": "Applied via Naukri inbuilt resume"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Leading Software Technologies (Lib Cap Infotech)",
+      "title": "C#/.net with SQL Developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-c-net-with-sql-developer-lib-cap-infotech-noida-pune-mumbai-all-areas-2-to-7-years-220725027469",
+      "location": "Hybrid - Noida, Mumbai, Pune",
+      "posted": "Few hours ago",
+      "notes": "Applied via Naukri inbuilt resume"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "E-Tech Services Private Limited",
+      "title": "Back End Developer/ API Developer",
+      "portal": "Naukri",
+      "url": "https://www.naukri.com/job-listings-back-end-developer-api-developer-e-tech-services-private-limited-gurugram-2-to-5-years-141226019395",
+      "location": "Gurugram (DLF CITY)",
+      "posted": "Few hours ago",
+      "notes": "Applied via Naukri inbuilt resume"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Siemens Healthineers",
+      "title": "Software Developer (P-100797)",
+      "portal": "HiringCafe / Company ATS",
+      "url": "https://careers.siemens-healthineers.com/global/en/job/P-100797/Software-Developer",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "1 day ago (Dec 13, 2026)",
+      "notes": "Applied on careers.siemens-healthineers.com with Sanjeev Resume - SDE .pdf (App ID: 6b1fc71c5605ac86e6a4121b)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "UnitedHealth Group",
+      "title": "Associate Business Analyst- .Net Web Developer",
+      "portal": "HiringCafe / Company ATS",
+      "url": "https://uhg.taleo.net/careersection/10780/jobapply.ftl?job=2405320",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted": "22 hours ago",
+      "notes": "Applied via Taleo Apply as Guest with Sanjeev Resume - SDE .pdf (Job #2405320)"
+    }
+  ],
+  "outreach": [
+    {
+      "date": "2026-12-14",
+      "company": "Shashwath Solution",
+      "contact_name": "Karthik Kashyap",
+      "role_team": "HR / Recruiting Contact",
+      "channel": "Gmail (Resume Attached)",
+      "contact_url": "mailto:karthik.kashyap@shashwathsolution.com",
+      "subject": "Referral Request - Software Development Executive - 1 (SDE-1) at Shashwath Solution",
+      "template_used": "gmail_draft"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "RiVirtual India",
+      "contact_name": "RiVirtual Team",
+      "role_team": "Company / Recruiting Contact",
+      "channel": "Gmail (Resume Attached)",
+      "contact_url": "mailto:hello@rivirtual.com",
+      "subject": "Referral Request - Software Engineer at RiVirtual India",
+      "template_used": "gmail_draft"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "AI Vidya",
+      "contact_name": "AI Vidya Team",
+      "role_team": "Company / Recruiting Contact",
+      "channel": "Gmail (Resume Attached)",
+      "contact_url": "mailto:contact@aividya.org",
+      "subject": "Referral Request - Software Engineer at AI Vidya",
+      "template_used": "gmail_draft"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Arise TechGlobal",
+      "contact_name": "Arise TechGlobal Team",
+      "role_team": "Company / Recruiting Contact",
+      "channel": "Gmail (Resume Attached)",
+      "contact_url": "mailto:info@arisetg.com",
+      "subject": "Referral Request - Product Engineer at Arise TechGlobal",
+      "template_used": "gmail_draft"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "InterviewCall",
+      "contact_name": "Shivam Gupta",
+      "role_team": "Educator @Interviewcall / SDE @Amazon (Engineering Team)",
+      "channel": "LinkedIn DM",
+      "contact_url": "https://www.linkedin.com/in/shivam-gupta-094543212/",
+      "subject": "Referral request for Product Engineers - 2 at InterviewCall",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "PhonePe",
+      "contact_name": "Yash Choudhary",
+      "role_team": "Software Engineer (Engineering Team)",
+      "channel": "LinkedIn DM",
+      "contact_url": "https://www.linkedin.com/in/yash1066/",
+      "subject": "Referral request for Software Engineer (3-5) at PhonePe",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "PhonePe",
+      "contact_name": "Ashutosh Chaubey",
+      "role_team": "SDE (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/ashutosh-chaubey-0441a9228/",
+      "subject": "Referral request for Software Engineer (3-5) at PhonePe",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "PhonePe",
+      "contact_name": "Raj Shukla",
+      "role_team": "Software Engineer (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/rajshukla9797/",
+      "subject": "Referral request for Software Engineer (3-5) at PhonePe",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "PhonePe",
+      "contact_name": "Dhwani Malhotra",
+      "role_team": "Talent Acquisition Tech (BFSI) (Recruiting Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/dhwani-malhotra12/",
+      "subject": "Referral request for Software Engineer (3-5) at PhonePe",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Gala Solutions",
+      "contact_name": "Pradeep Kumar",
+      "role_team": "Recruitment Manager (Recruiting Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/pradeep-kumar-a14b43338/",
+      "subject": "Referral request for Dotnet Developer at Gala Solutions",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Gala Solutions",
+      "contact_name": "Venkat K",
+      "role_team": "Manager, India (Leadership / Hiring Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/venkat-k-081884392/",
+      "subject": "Referral request for Dotnet Developer at Gala Solutions",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Coupa",
+      "contact_name": "Hameed Ur Rahman",
+      "role_team": "Software Engineer (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/hameed-ur-rahman/",
+      "subject": "Referral request for Software Engineer (.NET) - 11763 (Hyderabad) at Coupa",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Coupa",
+      "contact_name": "Sahil Sahu",
+      "role_team": "Associate Software Engineer (Junior Engineer)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/sahil-sahu-717264239/",
+      "subject": "Referral request for Software Engineer (.NET) - 11763 (Hyderabad) at Coupa",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Siemens Healthineers",
+      "contact_name": "Pooja M.",
+      "role_team": ".NET Developer | SDE (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/poojamishra03/",
+      "subject": "Referral request for Software Developer (P-100797) at Siemens Healthineers",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Siemens Healthineers",
+      "contact_name": "Sanjay Krishna M",
+      "role_team": "Software Developer (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/sanjay-krishna-m-4942261a9/",
+      "subject": "Referral request for Software Developer (P-100797) at Siemens Healthineers",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "UnitedHealth Group",
+      "contact_name": "Swayansu Abhisek",
+      "role_team": "Software Engineer / Optum (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/swayansuabhisek/",
+      "subject": "Referral request for Associate Business Analyst- .Net Web Developer at UnitedHealth Group",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "UnitedHealth Group",
+      "contact_name": "Krati .",
+      "role_team": "Software Engineer (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/krati-b511711b1/",
+      "subject": "Referral request for Associate Business Analyst- .Net Web Developer at UnitedHealth Group",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "GreyOrange",
+      "contact_name": "Daksh Srivastava",
+      "role_team": "Software Engineer (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/dakshsri/",
+      "subject": "Referral request for SDE-2 (Software Development Engineer-2) at GreyOrange",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "GreyOrange",
+      "contact_name": "Prince Yadav",
+      "role_team": "SDE2 (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/ecnirp/",
+      "subject": "Referral request for SDE-2 (Software Development Engineer-2) at GreyOrange",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Persistent Systems",
+      "contact_name": "Nikhil Gupta",
+      "role_team": "Senior Software Developer (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/nikhil-gupta-6b5711208/",
+      "subject": "Referral request for Software developer (C#.Net Developer) at Persistent Systems",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Persistent Systems",
+      "contact_name": "Devyani Mehta",
+      "role_team": "Associate Manager Talent Acquisition (Recruiting Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/devyani-mehta-659151b5/",
+      "subject": "Referral request for Software developer (C#.Net Developer) at Persistent Systems",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Signant Health",
+      "contact_name": "Priyanka Prasad",
+      "role_team": "Software Engineer (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/priyanka-prasad08/",
+      "subject": "Referral request for Software Engineer - AI Accelerated Development at Signant Health",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Signant Health",
+      "contact_name": "Abdullah Shaik",
+      "role_team": "Operations Software Engineer (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/abdullah-shaik-7010b9171/",
+      "subject": "Referral request for Software Engineer - AI Accelerated Development at Signant Health",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Prepay Nation",
+      "contact_name": "Rishabh Jain",
+      "role_team": "Frontend Software Engineer (Engineering Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/rishabh-jain-56a638157/",
+      "subject": "Referral request for Full-Stack .NET Engineer at Prepay Nation",
+      "template_used": "linkedin"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Prepay Nation",
+      "contact_name": "Komal Shinde",
+      "role_team": "Human Resource Manager (Recruiting / HR Team)",
+      "channel": "LinkedIn Connection Note",
+      "contact_url": "https://www.linkedin.com/in/komal-shinde-b4366697/",
+      "subject": "Referral request for Full-Stack .NET Engineer at Prepay Nation",
+      "template_used": "linkedin"
+    }
+  ]
+}

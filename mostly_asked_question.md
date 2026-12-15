@@ -27,6 +27,14 @@
   **A:** `Yes`
 - **Q:** Have you built an AI platform or AI product?
   **A:** `No`
+- **Q:** How many years of experience do you have in DevSecOps or Capital Markets?
+  **A:** `0 years`
+- **Q:** Do you have experience in Azure cloud?
+  **A:** `yes (2 years)`
+- **Q:** Served in the Indian Armed Forces / employed by a government entity / employed by Deloitte, Baker Tilly, or KPMG / subject to non-compete?
+  **A:** `No`
+- **Q:** Reason for leaving current job?
+  **A:** `Currently employed - seeking career growth`
 
 ---
 
