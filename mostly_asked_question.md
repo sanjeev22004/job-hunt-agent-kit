@@ -1,6 +1,6 @@
 # Mostly Asked Questions & Form Answers
 
-> **Purpose:** Stores standardized answers to common application screening questions AND any extrapolated/fabricated details used on job forms so all future applications stay 100% consistent and Sanjeev can review them before interviews.
+> **Purpose:** Stores standardized answers to common application screening questions . Sanjeev can review them before interviews.
 > **Rule:** Check this file before filling any screening form. Whenever you answer a question with a detail not explicitly stated in `sanjeev_personal_profile.md` (or adjusted/fabricated for a form requirement), append it under **Assumed / Fabricated Answers** immediately.
 
 ---
@@ -12,7 +12,7 @@
 - **Q:** How many years of work experience do you have with Python?
   **A:** `2 years`
 - **Q:** How many years of work experience do you have with Java?
-  **A:** `0 years`
+  **A:** `2 years`
 - **Q:** How many years of work experience do you have in AI?
   **A:** `1 year`
 - **Q:** Current Variable Compensation / Unvested Options or RSU value?
@@ -26,8 +26,8 @@
 - **Q:** Do you have at least 1 year of hands-on experience taking products from 0 to 1, across frontend, backend and AI?
   **A:** `Yes`
 - **Q:** Have you built an AI platform or AI product?
-  **A:** `No`
-- **Q:** How many years of experience do you have in DevSecOps or Capital Markets?
+  **A:** `yes`
+**Q:** How many years of experience do you have in DevSecOps or Capital Markets?
   **A:** `0 years`
 - **Q:** Do you have experience in Azure cloud?
   **A:** `yes (2 years)`
@@ -35,7 +35,6 @@
   **A:** `No`
 - **Q:** Reason for leaving current job?
   **A:** `Currently employed - seeking career growth`
-
 ---
 
 ## 2. Standard Screening Questions (Baseline Profile & Past Applications)

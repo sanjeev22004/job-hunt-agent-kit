@@ -52,7 +52,7 @@ Software Developer with experience in designing scalable microservices and high-
   - **Caching:** Integrated Redis distributed caching across key microservices, reducing database load and improving endpoint response times by 50%.
   - **AWS Services:** Leveraged the AWS ecosystem including SQS for asynchronous event-driven messaging, S3 for object storage, Cognito for identity management, AppConfig for dynamic feature configuration, and CloudWatch for centralized operational monitoring.
   - **Production Support:** Diagnosed and resolved production incidents across distributed microservices within a 50+ person engineering organization, collaborating cross-functionally to identify root causes and minimize service disruption.
-  - **Monitoring & Observability** *(added in 2026 Resume)*: Implemented comprehensive observability using AWS CloudWatch for centralized logging, Jaeger with OpenTelemetry for distributed tracing, and Prometheus for metrics tracking, improving issue detection and performance visibility across microservices by 60%.
+  - **Monitoring & Observability** *: Implemented comprehensive observability using AWS CloudWatch for centralized logging, Jaeger with OpenTelemetry for distributed tracing, and Prometheus for metrics tracking, improving issue detection and performance visibility across microservices by 60%.
 
 ---
 
@@ -127,7 +127,7 @@ Software Developer with experience in designing scalable microservices and high-
 - **Notice Period:** 'immediate joiner'  
 
 ### Job Search Workflow & Outreach Preferences 
-- **Guardrails & Screening FAQ:** Follow `guardrails.md` for all execution rules and `mostly_asked_question.md` for standardized/assumed form answers.
+- **Guardrails & Screening FAQ:** Follow `guardrails.md` for all execution rules, `mostly_asked_question.md` for verified form answers, and `unanswered_question.md` (via `manage_questions.py`) to log any unverified questions instead of fabricating or hallucinating answers.
 - **Preferred Job Sources:** LinkedIn, Naukri, HiringCafe, YC Work at a Startup, Indeed, `quantmloop.ai` (`https://quantmloop.ai`), and company career pages
 - **Job Freshness:** Strictly postings ≤ 2 days old only
 - **Primary Domain:** Software Engineering
@@ -148,7 +148,8 @@ Software Developer with experience in designing scalable microservices and high-
   LinkedIn: https://www.linkedin.com/in/sanjeev2004/
   ```
   - Contact targets per company: up to 3 Recruiting Team (Technical Recruiter, Talent Acquisition, Hiring Manager), up to 3 Engineering Team (Software Engineer Dept), up to 3 Junior Engineers (ASE / SDE I).
-  - **Strict Rule:** Never fabricate email addresses or contact information; only use publicly available contacts.
+  - **Strict Rule:** Never fabricate email addresses, contact information, or unverified screening answers; only use publicly available contacts and verified profile/FAQ facts.
+  - **Resume Attachment on Referrals:** Always attach `Sanjeev Resume - SDE .pdf` whenever requesting a referral via Gmail or through LinkedIn.
   - **AI Assistant Interaction Rules:**
     - Use Sanjeev's resume/profile (`Sanjeev Resume - SDE .pdf`) from context automatically without asking him to re-upload.
     

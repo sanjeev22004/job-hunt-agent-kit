@@ -39,10 +39,11 @@ All AI agents executing Sanjeev's job hunt workflow MUST follow these guardrails
 - **Inbuilt Resume vs. PDF Upload:**
   - On **LinkedIn Easy Apply** and **Naukri**, use the **inbuilt/saved resume**, use can also use Naukri agent (Neo)
   - On **external ATS portals** requiring upload, attach `Sanjeev Resume - SDE .pdf`.
-  - On **all referral emails and LinkedIn referral messages**, **always attach `Sanjeev Resume - SDE .pdf`**.
-- **Consistent Screening Answers (`mostly_asked_question.md`):**
-  - Check `mostly_asked_question.md` before answering application form questions.
-  - Whenever an application requires an extrapolated, standardized, or fabricated detail not explicitly in `sanjeev_personal_profile.md`, **immediately append that Q&A pair to `mostly_asked_question.md`** so  Sanjeev can review it in future.
+  - **LinkedIn Referral Resume Attachment:** Whenever requesting a referral through LinkedIn (DM, InMail, or follow-up message after connecting), **always attach `Sanjeev Resume - SDE .pdf`** in the LinkedIn message composer. Also attach `Sanjeev Resume - SDE .pdf` on all referral emails/drafts.
+- **Unknown Information & Hallucination Prevention (`mostly_asked_question.md` & `unanswered_question.md`):**
+  - At the start of each run, execute `python3 .agents/skills/job-hunt/scripts/manage_questions.py sync` so any questions Sanjeev answered in `unanswered_question.md` are automatically moved to `mostly_asked_question.md` (idempotently).
+  - Check `sanjeev_personal_profile.md`, `mostly_asked_question.md`, before answering application form questions.
+
 - **Autonomous Execution & Safety:**
   - Do not pause to ask permission before submitting applications or sending referral requests.
   - **Pause only** for login walls, 2FA, or CAPTCHAs (never attempt to bypass CAPTCHAs or anti-bot gates), have 5 min timeout after that you will move to next site skipping it.

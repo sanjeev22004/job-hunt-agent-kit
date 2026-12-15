@@ -299,6 +299,28 @@ def build_workbook_sheets(run_date: str, jobs: list[dict], outreach: list[dict],
     ]
 
 
+def auto_sync_questions(trackers_dir: str) -> dict | None:
+    """Best-effort idempotent sync of unanswered_question.md -> mostly_asked_question.md."""
+    base_dir = os.path.dirname(os.path.abspath(trackers_dir))
+    unans_path = os.path.join(base_dir, "unanswered_question.md")
+    mostly_path = os.path.join(base_dir, "mostly_asked_question.md")
+    if not (os.path.exists(unans_path) and os.path.exists(mostly_path)):
+        return None
+    scripts_dir = os.path.dirname(os.path.abspath(__file__))
+    if not os.path.exists(os.path.join(scripts_dir, "manage_questions.py")):
+        return None
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(
+        "manage_questions", os.path.join(scripts_dir, "manage_questions.py")
+    )
+    if spec is None or spec.loader is None:
+        return None
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.cmd_sync(unans_path, mostly_path)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Export dated Job Hunt JSON and Excel (.xlsx) tracker.")
     parser.add_argument("--input", help="Path to run JSON payload to merge into today's dated tracker.")
@@ -322,10 +344,12 @@ def main() -> None:
     prev_path, today_exists, seen_urls, seen_contacts, today_data = load_dedup_sets(args.trackers_dir, run_date)
 
     if args.prev_context:
+        question_sync = auto_sync_questions(args.trackers_dir)
         print(json.dumps({
             "run_date": run_date,
             "previous_json": prev_path,
             "today_json": today_exists,
+            "question_sync": question_sync,
             "seen_urls": sorted(seen_urls),
             "seen_contacts": [list(c) for c in sorted(seen_contacts)],
         }, indent=2, ensure_ascii=False))

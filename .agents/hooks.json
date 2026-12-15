@@ -1,0 +1,11 @@
+{
+  "auto-sync-questions": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./skills/job-hunt/scripts/manage_questions.py --base-dir .. sync --hook",
+        "timeout": 10
+      }
+    ]
+  }
+}

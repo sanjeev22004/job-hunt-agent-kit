@@ -1,11 +1,13 @@
 ---
 name: job-hunt
 description: >-
-  Run Sanjeev's job-hunt workflow on demand: apply and request referrals for 
-  fresh jobs(<= 2 days old) .NET/C# Backend and Mid-Level SDE roles, log screening
-  answers in mostly_asked_question.md, write dated JSON and Excel trackers
-  (storing only 2 templates: 1 gmail_draft, 1 linkedin), and sync to Google
-  Sheets.
+  Run Sanjeev's job-hunt workflow on demand: sync answered questions from
+  unanswered_question.md to mostly_asked_question.md, apply and request referrals
+  for fresh jobs(<= 2 days old) .NET/C# Backend and Mid-Level SDE roles (always
+  attaching Sanjeev's resume PDF on LinkedIn referral message and Gmail referrals), log
+  unverifiable questions(that you can't make up ex: present adress,addhar number , fathers name etc) to unanswered_question.md without hallucinating, write
+  dated JSON and Excel trackers (storing only 2 templates: 1 gmail_draft, 1
+  linkedin), and sync to Google Sheets.
 ---
 
 # Job Hunt & Referral Outreach (`/job-hunt`)
@@ -16,17 +18,23 @@ Use this skill when the user invokes `/job-hunt` or asks to apply to jobs and se
 
 Resolve `<SOURCE_DIR>` as the folder containing `sanjeev_personal_profile.md` (default on this machine: `/home/unthinkable-lap/Desktop/job-hunt-agent-kit`).
 
-1. Read `<SOURCE_DIR>/guardrails.md`, `<SOURCE_DIR>/sanjeev_personal_profile.md`, `<SOURCE_DIR>/mostly_asked_question.md`, and `<SOURCE_DIR>/gsheets_config.json`.
-2. **Previous-Day-Only Deduplication:**
+1. Read `<SOURCE_DIR>/guardrails.md`, `<SOURCE_DIR>/sanjeev_personal_profile.md`, `<SOURCE_DIR>/mostly_asked_question.md`, `<SOURCE_DIR>/unanswered_question.md`, and `<SOURCE_DIR>/gsheets_config.json`.
+2. **Sync Question Knowledge Base (Idempotent):**
+   Run `manage_questions.py sync` at the start of every run so any questions Sanjeev answered in `unanswered_question.md` are automatically moved into `mostly_asked_question.md`:
+   ```bash
+   python3 "<SOURCE_DIR>/.agents/skills/job-hunt/scripts/manage_questions.py" \
+     --base-dir "<SOURCE_DIR>" sync
+   ```
+3. **Previous-Day-Only Deduplication:**
    Run `--prev-context` so you read **only the previous day's JSON** (and today's JSON if re-running today)—never read all historical JSON files:
    ```bash
    python3 "<SOURCE_DIR>/.agents/skills/job-hunt/scripts/export_excel.py" \
      --prev-context \
      --trackers-dir "<SOURCE_DIR>/trackers"
    ```
-3. **Resume Handling:**
-   - On **LinkedIn** and **Naukri** job applications, use the **inbuilt/saved resume** already stored in Sanjeev's LinkedIn/Naukri account.
-   - On **external portals/ATS forms** requiring a file upload and on **all referral messages/emails**, use `<SOURCE_DIR>/Sanjeev Resume - SDE .pdf`.
+4. **Resume Handling:**
+   - On **LinkedIn Easy Apply** and **Naukri** job applications, use the **inbuilt/saved resume** already stored in Sanjeev's LinkedIn/Naukri account.
+   - On **external portals/ATS forms** requiring a file upload and on **all referral messages/emails (both Gmail and LinkedIn)**, always attach `<SOURCE_DIR>/Sanjeev Resume - SDE .pdf`.
 
 ### Key Guardrails Summary (Full Rules in `guardrails.md`)
 - **No 20-Job Restriction:** Target **20+ fresh matching jobs** across different sites per run (apply to all qualifying roles found).
@@ -39,7 +47,15 @@ Resolve `<SOURCE_DIR>` as the folder containing `sanjeev_personal_profile.md` (d
 1. Search LinkedIn, Naukri, HiringCafe, YC Work at a Startup, Indeed, `quantmloop.ai` (`https://quantmloop.ai`), and company career pages for qualifying roles posted **<= 2 days ago** whose URLs are not in the previous day's (or today's) JSON (target **20+ fresh matching jobs** across different sites).
 2. Apply immediately to each qualifying job via browser (or verified direct email if that is the application method):
    - Use inbuilt resume on LinkedIn Easy Apply / Naukri; upload `Sanjeev Resume - SDE .pdf` on external ATS forms.
-   - **Screening Questions (`mostly_asked_question.md`):** Check `mostly_asked_question.md` first and reuse recorded answers. If a form requires a detail not in `sanjeev_personal_profile.md` (and you assume/fabricate a value), **append the Q&A to `mostly_asked_question.md` immediately** so future runs stay consistent.
+   - **Screening Questions & Hallucination Prevention (`mostly_asked_question.md` & `unanswered_question.md`):** Check `sanjeev_personal_profile.md`, `mostly_asked_question.md`, and `Sanjeev Resume - SDE .pdf` first and reuse verified answers. **Never fabricate, guess, or hallucinate** missing details. If a question cannot be verified from available sources, run:
+     ```bash
+     python3 "<SOURCE_DIR>/.agents/skills/job-hunt/scripts/manage_questions.py" \
+       --base-dir "<SOURCE_DIR>" add \
+       --question "<exact question>" \
+       --context "<company - role on portal>" \
+       --missing "<what information is missing from profile/resume>"
+     ```
+     (`manage_questions.py add` checks both `mostly_asked_question.md` and `unanswered_question.md` for duplicates and logs the question, context, missing info, and date.) If a mandatory form field cannot be verified, skip submitting that form rather than guessing.
    - Pause only for login walls, 2FA, or CAPTCHAs.
 
 ## 3. Referral Outreach (Use ONLY the Referral Template)
@@ -65,12 +81,14 @@ sanjeevprasad2004@gmail.com | 7546022671
 LinkedIn: https://www.linkedin.com/in/sanjeev2004/
 ```
 
-3. **Sending / Drafting & Always Attaching Resume:**
-   - **Always attach `<SOURCE_DIR>/Sanjeev Resume - SDE .pdf`** on every referral email/draft and on LinkedIn messages/InMail where file attachment is supported.
+3. **Sending / Drafting & Always Attaching Resume (`Sanjeev Resume - SDE .pdf`):**
+   - **Always attach `<SOURCE_DIR>/Sanjeev Resume - SDE .pdf`** on every referral email/draft **and whenever requesting a referral through LinkedIn** (DM, InMail, or message).
    - **Gmail (`gmail` CLI):**
      - Unattended scheduled runs (`AGY_UNATTENDED` set): `gmail mutate create-draft --to "<email>" --subject "<subject>" --body-file <file> --file "<SOURCE_DIR>/Sanjeev Resume - SDE .pdf"` (or attach PDF if supported; verify `gmail` CLI flags).
      - Interactive runs: `gmail mutate send-with-attachment --to "<email>" --subject "<subject>" --body-file <file> --attach "<SOURCE_DIR>/Sanjeev Resume - SDE .pdf"` without pausing to ask confirmation.
-   - **LinkedIn DMs:** Use the browser agent to send the referral template directly without pausing (pause only if login, 2FA, or CAPTCHA blocks).
+   - **LinkedIn Referrals (Browser Subagent):**
+     - Stage `<SOURCE_DIR>/Sanjeev Resume - SDE .pdf` in `<Artifact Directory Path>/browser_sandbox/uploads/` (if required by the browser upload tool) and use the attachment/paperclip button in the LinkedIn message/InMail composer to **attach `Sanjeev Resume - SDE .pdf`** along with the exact referral template, without pausing (pause only if login, 2FA, or CAPTCHA blocks).
+     - Never send a LinkedIn referral request without attaching the resume PDF. If a target requires accepting a connection request before messaging with attachments, send the connection request first and attach `Sanjeev Resume - SDE .pdf` in the LinkedIn referral message once messaging is open.
 
 ## 4. Write Dated JSON & Dated Excel Tracker (No `message_body` Per Row)
 
